@@ -1,0 +1,2142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Para Priscila 💕</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet"/>
+<style>
+:root{--rose:#e8647a;--blush:#f9c4cf;--cream:#fff8f4;--petal:#fde8ec;--deep:#7d2035;--text:#3a1a22;}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--cream);font-family:'Quicksand',sans-serif;color:var(--text);overflow-x:hidden;}
+
+/* ── PAGE TABS ── */
+#page-tabs{position:fixed;top:0;left:0;right:0;z-index:300;display:flex;justify-content:center;gap:.5rem;padding:.7rem 1rem;background:rgba(255,248,244,.95);backdrop-filter:blur(16px);border-bottom:1.5px solid var(--blush);}
+.page-tab{background:none;border:2px solid var(--blush);border-radius:50px;padding:.45rem 1.4rem;font-family:'Quicksand',sans-serif;font-size:.85rem;font-weight:700;color:#a05068;cursor:pointer;transition:all .25s;letter-spacing:.03em;}
+.page-tab:hover{background:var(--petal);border-color:var(--rose);}
+.page-tab.active{background:var(--rose);color:white;border-color:var(--rose);box-shadow:0 4px 16px rgba(232,100,122,.35);}
+
+/* ── PAGES ── */
+.page{display:none;padding-top:62px;}
+.page.active{display:block;}
+
+/* ── HEARTS ── */
+#hearts-bg{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden;}
+.hrt{position:absolute;bottom:-60px;animation:floatUp linear infinite;opacity:0;}
+@keyframes floatUp{0%{transform:translateY(0) rotate(0deg);opacity:0;}10%{opacity:.55;}90%{opacity:.25;}100%{transform:translateY(-110vh) rotate(30deg);opacity:0;}}
+
+/* ── HERO ── */
+#hero{position:relative;min-height:calc(100vh - 62px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem;background:radial-gradient(ellipse at 60% 40%,#fde8ec 0%,#fff8f4 70%);z-index:1;}
+.petal-ring{font-size:3.5rem;animation:spin 18s linear infinite;display:inline-block;margin-bottom:1rem;filter:drop-shadow(0 4px 12px rgba(232,100,122,.35));}
+@keyframes spin{to{transform:rotate(360deg);}}
+#hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.8rem,8vw,5.5rem);color:var(--rose);line-height:1.1;letter-spacing:-1px;animation:fadeDown 1s ease both;}
+#hero h1 em{font-style:italic;color:var(--deep);}
+#hero .subtitle{margin-top:1rem;font-size:1.15rem;color:#a05068;letter-spacing:.08em;animation:fadeDown 1.3s ease both;}
+.scroll-hint{margin-top:3rem;font-size:.85rem;color:#c0889a;animation:bounce 2s ease infinite;letter-spacing:.12em;text-transform:uppercase;}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-24px)}to{opacity:1;transform:translateY(0)}}
+
+/* ── SECTIONS ── */
+section{position:relative;z-index:1;padding:5rem 1.5rem;max-width:760px;margin:0 auto;}
+.section-label{display:inline-block;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--rose);background:var(--petal);border-radius:20px;padding:.3rem 1rem;margin-bottom:1.2rem;font-weight:600;}
+h2{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3rem);color:var(--deep);line-height:1.2;margin-bottom:1.5rem;}
+@keyframes slideUp{to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+
+/* ── COUNTERS ── */
+#counters-section{text-align:center;max-width:940px;}
+.counters-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;margin-top:2rem;}
+.counter-card{background:white;border-radius:1.8rem;padding:1.6rem 1.2rem;box-shadow:0 6px 28px rgba(232,100,122,.13);border:1.5px solid #fcdde5;display:flex;flex-direction:column;align-items:center;gap:.4rem;transition:transform .3s,box-shadow .3s;opacity:0;transform:translateY(30px);}
+.counter-card.visible{animation:slideUp .6s ease forwards;}
+.counter-card:hover{transform:translateY(-6px) scale(1.02);box-shadow:0 12px 36px rgba(232,100,122,.2);}
+.counter-icon{font-size:2.2rem;}
+.counter-event{font-family:'Playfair Display',serif;font-size:.98rem;color:var(--deep);font-weight:700;text-align:center;line-height:1.3;}
+.counter-since{font-size:.72rem;color:#b06880;letter-spacing:.06em;margin-top:.1rem;}
+.counter-numbers{display:flex;gap:.45rem;margin-top:.6rem;flex-wrap:wrap;justify-content:center;}
+.cnt-box{background:var(--petal);border-radius:.8rem;padding:.35rem .6rem;text-align:center;min-width:50px;}
+.cnt-num{font-family:'Playfair Display',serif;font-size:1.45rem;color:var(--rose);font-weight:700;display:block;line-height:1;}
+.cnt-label{font-size:.6rem;color:#c08898;letter-spacing:.08em;text-transform:uppercase;}
+.counter-sentence{font-size:.8rem;color:#9a4060;font-style:italic;text-align:center;line-height:1.55;margin-top:.4rem;padding:0 .3rem;}
+
+/* ── PHOTOS ── */
+#photos-section{text-align:center;}
+.photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;}
+.photo-slot{aspect-ratio:1;border-radius:1.5rem;border:3px dashed var(--blush);display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--petal);color:#c08898;font-size:.78rem;letter-spacing:.05em;cursor:pointer;transition:all .3s ease;overflow:hidden;position:relative;}
+.photo-slot:hover{border-color:var(--rose);background:#fcd5dd;transform:scale(1.04);}
+.photo-slot .icon{font-size:2rem;margin-bottom:.4rem;}
+.photo-slot img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;border-radius:1.3rem;}
+.photo-slot input[type="file"]{display:none;}
+.photo-caption{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(125,32,53,.75));color:white;font-size:.72rem;padding:1.2rem .6rem .5rem;border-radius:0 0 1.3rem 1.3rem;text-align:center;display:none;font-weight:600;}
+
+/* ── POEM BOOK ── */
+#poembook-section{text-align:center;max-width:700px;}
+.poembook-tabs{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;margin:1.5rem 0 1rem;}
+.ptab{background:white;border:2px solid var(--blush);color:#a05068;border-radius:50px;padding:.45rem 1.2rem;font-family:'Quicksand',sans-serif;font-size:.82rem;font-weight:600;cursor:pointer;transition:all .3s;}
+.ptab:hover,.ptab.active{background:var(--rose);color:white;border-color:var(--rose);}
+.poem-page{display:none;background:linear-gradient(135deg,#fce4ec,#fff8f4);border-radius:2rem;padding:3rem 2.5rem;box-shadow:0 10px 40px rgba(232,100,122,.12);border:1.5px solid #fcdde5;text-align:center;}
+.poem-page.active{display:block;animation:fadeIn .4s ease;}
+.poem-page .poem-title{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--deep);margin-bottom:1.5rem;}
+.poem-page .poem-body{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(1rem,2.2vw,1.15rem);line-height:2.1;color:#6b2d42;white-space:pre-line;}
+.poem-page .poem-date{margin-top:1.5rem;font-size:.75rem;color:#b07888;letter-spacing:.1em;text-transform:uppercase;}
+.poem-add-btn{margin-top:1.5rem;background:white;color:var(--rose);border:2px dashed var(--blush);border-radius:50px;padding:.6rem 1.8rem;font-family:'Quicksand',sans-serif;font-size:.9rem;font-weight:600;cursor:pointer;transition:all .3s;}
+.poem-add-btn:hover{background:var(--petal);border-color:var(--rose);}
+
+/* ── POEM MODAL ── */
+.poem-modal{display:none;position:fixed;inset:0;z-index:500;background:rgba(125,32,53,.35);backdrop-filter:blur(4px);align-items:center;justify-content:center;padding:1rem;}
+.poem-modal.open{display:flex;}
+.poem-modal-box{background:white;border-radius:2rem;padding:2.5rem 2rem;max-width:520px;width:100%;box-shadow:0 20px 60px rgba(125,32,53,.2);}
+.poem-modal-box h3{font-family:'Playfair Display',serif;color:var(--deep);margin-bottom:1.2rem;font-size:1.4rem;}
+.poem-modal-box input,.poem-modal-box textarea{width:100%;border:1.5px solid var(--blush);border-radius:1rem;padding:.75rem 1rem;font-family:'Quicksand',sans-serif;font-size:.9rem;color:var(--text);outline:none;margin-bottom:.8rem;background:var(--cream);resize:vertical;}
+.poem-modal-box input:focus,.poem-modal-box textarea:focus{border-color:var(--rose);}
+.poem-modal-box textarea{min-height:160px;}
+.modal-btns{display:flex;gap:.8rem;justify-content:flex-end;}
+.modal-save{background:linear-gradient(135deg,#e8647a,#c0405a);color:white;border:none;border-radius:50px;padding:.7rem 2rem;font-family:'Quicksand',sans-serif;font-weight:700;cursor:pointer;font-size:.95rem;}
+.modal-cancel{background:white;color:#a05068;border:2px solid var(--blush);border-radius:50px;padding:.7rem 1.5rem;font-family:'Quicksand',sans-serif;font-weight:600;cursor:pointer;font-size:.95rem;}
+
+/* ── REASONS ── */
+#reasons-section{text-align:center;}
+.reasons-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem;margin-top:2rem;text-align:left;}
+.reason-card{background:white;border-radius:1.4rem;padding:1.4rem 1.2rem;box-shadow:0 4px 20px rgba(232,100,122,.1);border:1.5px solid #fcdde5;transition:transform .3s,box-shadow .3s;opacity:0;transform:translateY(30px);}
+.reason-card.visible{animation:slideUp .6s ease forwards;}
+.reason-card:hover{transform:translateY(-6px) scale(1.02);box-shadow:0 10px 32px rgba(232,100,122,.18);}
+.reason-number{font-size:2rem;margin-bottom:.5rem;}
+.reason-card h3{font-family:'Playfair Display',serif;font-size:1rem;color:var(--deep);margin-bottom:.3rem;}
+.reason-card p{font-size:.85rem;color:#9a5568;line-height:1.5;}
+
+/* ── TIMELINE ── */
+#timeline-section{text-align:center;max-width:680px;}
+.timeline{position:relative;margin-top:3rem;}
+.timeline::before{content:'';position:absolute;left:50%;top:0;bottom:0;width:3px;background:linear-gradient(to bottom,var(--blush),var(--rose),var(--blush));transform:translateX(-50%);border-radius:3px;}
+.tl-item{display:flex;align-items:flex-start;gap:1.5rem;margin-bottom:2.5rem;opacity:0;transform:translateY(24px);transition:all .6s ease;}
+.tl-item.visible{opacity:1;transform:translateY(0);}
+.tl-item:nth-child(odd){flex-direction:row-reverse;text-align:right;}
+.tl-item:nth-child(odd) .tl-card{align-items:flex-end;}
+.tl-dot{flex-shrink:0;width:48px;height:48px;background:white;border:3px solid var(--rose);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.4rem;box-shadow:0 4px 16px rgba(232,100,122,.25);position:relative;z-index:1;}
+.tl-card{flex:1;background:white;border-radius:1.2rem;padding:1.1rem 1.3rem;box-shadow:0 4px 20px rgba(232,100,122,.1);border:1.5px solid #fcdde5;display:flex;flex-direction:column;gap:.2rem;}
+.tl-date{font-size:.72rem;letter-spacing:.12em;color:var(--rose);text-transform:uppercase;font-weight:700;}
+.tl-title{font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--deep);}
+.tl-desc{font-size:.82rem;color:#9a5568;line-height:1.5;}
+
+/* ── QUESTION ── */
+#question-section{text-align:center;padding-bottom:8rem;}
+.big-question{font-family:'Playfair Display',serif;font-size:clamp(2rem,6vw,4rem);color:var(--deep);line-height:1.2;margin-bottom:3rem;}
+.big-question em{color:var(--rose);font-style:italic;}
+.btn-group{display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap;margin-top:1rem;}
+.btn-yes{background:linear-gradient(135deg,#e8647a,#c0405a);color:white;border:none;border-radius:50px;padding:1rem 3rem;font-family:'Quicksand',sans-serif;font-size:1.2rem;font-weight:700;cursor:pointer;box-shadow:0 8px 24px rgba(200,60,90,.35);transition:all .3s;letter-spacing:.05em;}
+.btn-yes:hover{transform:scale(1.08) translateY(-3px);box-shadow:0 14px 36px rgba(200,60,90,.45);}
+.btn-no{background:white;color:var(--rose);border:2.5px solid var(--blush);border-radius:50px;padding:1rem 2.5rem;font-family:'Quicksand',sans-serif;font-size:1rem;font-weight:600;cursor:pointer;position:relative;}
+
+/* ── POEM TAB PAGE ── */
+#page-poem{background:var(--cream);}
+.poem-tab-hero{text-align:center;padding:4rem 1.5rem 2rem;background:radial-gradient(ellipse at 50% 30%,#fde8ec,#fff8f4 70%);}
+.poem-tab-hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,6vw,3.5rem);color:var(--deep);font-style:italic;}
+.poem-tab-hero p{color:#a05068;margin-top:.6rem;font-size:.95rem;}
+.poem-cards-wrap{max-width:680px;margin:0 auto;padding:2rem 1.5rem 6rem;}
+
+/* ── GAME TAB PAGE ── */
+#page-game{background:var(--cream);}
+.game-tab-hero{text-align:center;padding:4rem 1.5rem 2rem;background:radial-gradient(ellipse at 50% 30%,#fde8ec,#fff8f4 70%);}
+.game-tab-hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,6vw,3.5rem);color:var(--deep);}
+.game-tab-hero p{color:#a05068;margin-top:.6rem;font-size:.95rem;}
+.game-wrap{max-width:580px;margin:0 auto;padding:2rem 1.5rem 6rem;text-align:center;}
+.game-stats{display:flex;justify-content:center;gap:2rem;margin:1.5rem 0;font-size:.9rem;color:#a05068;font-weight:600;}
+.game-stats span{background:var(--petal);padding:.4rem 1.2rem;border-radius:20px;}
+.memory-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem;margin:1.5rem auto;max-width:520px;}
+.mem-card{aspect-ratio:1;cursor:pointer;perspective:600px;border-radius:1rem;}
+.mem-inner{width:100%;height:100%;position:relative;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.4,0,.2,1);border-radius:1rem;}
+.mem-card.flipped .mem-inner,.mem-card.matched .mem-inner{transform:rotateY(180deg);}
+.mem-card.matched .mem-back{background:linear-gradient(135deg,#fce4ec,#ffd6e0);border-color:var(--rose);}
+.mem-front,.mem-back{position:absolute;inset:0;backface-visibility:hidden;border-radius:1rem;display:flex;align-items:center;justify-content:center;border:2px solid var(--blush);box-shadow:0 2px 12px rgba(232,100,122,.1);}
+.mem-front{background:linear-gradient(135deg,#fce4ec,#fde8ec);font-size:1.6rem;}
+.mem-back{background:white;transform:rotateY(180deg);font-size:2.2rem;}
+.mem-card.wrong .mem-inner{animation:shake .4s ease;}
+@keyframes shake{0%,100%{transform:rotateY(180deg) translateX(0)}25%{transform:rotateY(180deg) translateX(-6px)}75%{transform:rotateY(180deg) translateX(6px)}}
+.btn-restart{background:white;color:var(--rose);border:2px solid var(--blush);border-radius:50px;padding:.7rem 2rem;font-family:'Quicksand',sans-serif;font-size:.95rem;font-weight:600;cursor:pointer;transition:all .3s;margin-top:.5rem;}
+.btn-restart:hover{background:var(--petal);border-color:var(--rose);transform:scale(1.04);}
+#game-win{display:none;margin-top:1.5rem;padding:1.8rem;background:linear-gradient(135deg,#fce4ec,#fff8f4);border-radius:1.5rem;border:2px solid var(--blush);}
+#game-win p{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--deep);font-style:italic;}
+
+/* ── YES SCREEN ── */
+#yes-screen{display:none;position:fixed;inset:0;z-index:999;background:linear-gradient(135deg,#fce4ec,#fff0f3);flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem;}
+#yes-screen.active{display:flex;}
+#yes-screen h2{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,8vw,5rem);color:var(--deep);animation:popIn .7s cubic-bezier(.34,1.56,.64,1) both;}
+#yes-screen p{margin-top:1rem;font-size:1.2rem;color:#a05068;animation:fadeDown 1s .4s ease both;}
+.confetti-emoji{font-size:4rem;animation:popIn .5s cubic-bezier(.34,1.56,.64,1) both;margin-bottom:1rem;}
+@keyframes popIn{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:scale(1)}}
+
+/* ── FLOWER FIELD TAB ── */
+#page-flowers{background:#d4eaf7;overflow:hidden;}
+#flower-scene{position:relative;width:100%;height:calc(100vh - 62px);overflow:hidden;cursor:pointer;}
+
+/* Sky gradient that shifts at dusk */
+.sky{position:absolute;inset:0;background:linear-gradient(180deg,#a8d8f0 0%,#fce4ec 60%,#ffe8b0 100%);transition:background 3s ease;}
+.sky.dusk{background:linear-gradient(180deg,#f4a460 0%,#e8647a 40%,#7d2035 100%);}
+
+/* Sun */
+.sun{position:absolute;top:10%;left:50%;transform:translateX(-50%);width:80px;height:80px;background:radial-gradient(circle,#fff9c4,#ffd54f);border-radius:50%;box-shadow:0 0 40px 20px rgba(255,213,79,.4);animation:sunFloat 6s ease-in-out infinite;}
+@keyframes sunFloat{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-10px)}}
+
+/* Clouds */
+.cloud{position:absolute;background:white;border-radius:50px;opacity:.85;animation:cloudDrift linear infinite;}
+.cloud::before,.cloud::after{content:'';position:absolute;background:white;border-radius:50%;}
+.cloud-1{width:120px;height:38px;top:12%;animation-duration:28s;animation-delay:-4s;}
+.cloud-1::before{width:60px;height:55px;top:-28px;left:18px;}
+.cloud-1::after{width:45px;height:40px;top:-20px;left:55px;}
+.cloud-2{width:90px;height:28px;top:20%;animation-duration:22s;animation-delay:-12s;}
+.cloud-2::before{width:45px;height:42px;top:-22px;left:12px;}
+.cloud-2::after{width:35px;height:30px;top:-14px;left:40px;}
+.cloud-3{width:140px;height:42px;top:8%;animation-duration:35s;animation-delay:-20s;}
+.cloud-3::before{width:70px;height:60px;top:-32px;left:22px;}
+.cloud-3::after{width:55px;height:48px;top:-24px;left:65px;}
+@keyframes cloudDrift{from{left:-200px}to{left:110%}}
+
+/* Hills */
+.hills{position:absolute;bottom:0;left:0;right:0;height:55%;}
+.hill{position:absolute;bottom:0;border-radius:50% 50% 0 0;}
+.hill-back{width:130%;height:75%;left:-15%;background:linear-gradient(180deg,#b8e0a0,#8cc870);bottom:0;}
+.hill-mid{width:110%;height:60%;left:-5%;background:linear-gradient(180deg,#c8e88a,#a0d460);bottom:0;}
+.hill-front{width:120%;height:45%;left:-10%;background:linear-gradient(180deg,#d4f090,#b0e050);bottom:0;}
+
+/* Flowers row */
+.flowers-row{position:absolute;bottom:0;left:0;right:0;height:38%;display:flex;align-items:flex-end;padding-bottom:4px;}
+.flower{position:absolute;bottom:0;display:flex;flex-direction:column;align-items:center;transform-origin:bottom center;}
+.flower-stem{width:3px;border-radius:2px;background:#5a9e3a;}
+.flower-head{border-radius:50%;margin-bottom:1px;position:relative;}
+.flower-head::before{content:'';position:absolute;inset:-3px;border-radius:50%;opacity:.4;}
+.flower:hover{animation:flowerBob .4s ease;}
+@keyframes flowerBob{0%,100%{transform:rotate(0deg)}25%{transform:rotate(-8deg)}75%{transform:rotate(8deg)}}
+@keyframes sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+
+/* Falling petals */
+.petal{position:absolute;top:-20px;border-radius:50% 0 50% 0;opacity:0;animation:petalFall linear infinite;}
+@keyframes petalFall{
+  0%{transform:translateY(0) rotate(0deg) translateX(0);opacity:0;}
+  10%{opacity:.8;}
+  90%{opacity:.4;}
+  100%{transform:translateY(110vh) rotate(720deg) translateX(80px);opacity:0;}
+}
+
+/* Path */
+.path{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:120px;height:90%;background:linear-gradient(180deg,rgba(210,180,120,.0),rgba(210,180,120,.5));border-radius:60px 60px 0 0;}
+
+/* Silhouettes */
+.couple{position:absolute;bottom:18%;left:50%;transform:translateX(-50%);display:flex;align-items:flex-end;gap:6px;animation:coupleWalk 1.2s ease-in-out infinite;}
+@keyframes coupleWalk{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-5px)}}
+
+.silhouette{display:flex;flex-direction:column;align-items:center;position:relative;}
+/* Body parts using CSS shapes */
+.sil-head{border-radius:50%;background:#2c1810;box-shadow:0 2px 8px rgba(0,0,0,.3);}
+.sil-body{background:#2c1810;border-radius:4px 4px 0 0;box-shadow:0 2px 8px rgba(0,0,0,.2);}
+.sil-legs{display:flex;gap:3px;}
+.sil-leg{background:#2c1810;border-radius:0 0 3px 3px;transform-origin:top center;}
+/* Hair detail for her */
+.sil-hair{position:absolute;top:-8px;width:100%;background:#2c1810;border-radius:50% 50% 0 0;height:12px;}
+.sil-dress{background:#2c1810;border-radius:0 0 14px 14px;clip-path:polygon(10% 0%,90% 0%,100% 100%,0% 100%);}
+/* Arms / holding hands */
+.arms{position:absolute;bottom:28px;display:flex;width:100%;justify-content:space-between;}
+.arm{width:22px;height:5px;background:#2c1810;border-radius:3px;position:absolute;bottom:0;}
+.arm-his{right:-28px;transform:rotate(-15deg);transform-origin:left center;}
+.arm-hers{left:-28px;transform:rotate(15deg);transform-origin:right center;}
+/* Heart above */
+.couple-heart{position:absolute;top:-36px;left:50%;transform:translateX(-50%);font-size:1.3rem;animation:heartPulse 1.5s ease-in-out infinite;}
+@keyframes heartPulse{0%,100%{transform:translateX(-50%) scale(1)}50%{transform:translateX(-50%) scale(1.3)}}
+
+/* Name labels */
+.name-tag{position:absolute;bottom:-22px;font-family:'Quicksand',sans-serif;font-size:.65rem;font-weight:700;color:var(--deep);white-space:nowrap;opacity:.8;}
+
+/* Butterflies */
+.butterfly{position:absolute;font-size:1.2rem;animation:butterflyFloat linear infinite;}
+@keyframes butterflyFloat{
+  0%{transform:translate(0,0) rotate(0deg);opacity:0;}
+  10%{opacity:1;}
+  50%{transform:translate(80px,-60px) rotate(20deg);}
+  90%{opacity:.8;}
+  100%{transform:translate(-20px,-120px) rotate(-10deg);opacity:0;}
+}
+
+/* Caption overlay */
+.scene-caption{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);background:rgba(255,255,255,.82);backdrop-filter:blur(8px);border-radius:50px;padding:.5rem 1.4rem;font-family:'Playfair Display',serif;font-size:.9rem;color:var(--deep);font-style:italic;white-space:nowrap;box-shadow:0 4px 20px rgba(125,32,53,.12);border:1px solid var(--blush);}
+
+/* Controls */
+.scene-controls{position:absolute;top:12px;right:12px;display:flex;gap:.5rem;z-index:10;}
+.scene-btn{background:rgba(255,255,255,.8);border:1.5px solid var(--blush);border-radius:50px;padding:.3rem .9rem;font-family:'Quicksand',sans-serif;font-size:.75rem;font-weight:700;color:var(--deep);cursor:pointer;transition:all .25s;backdrop-filter:blur(4px);}
+.scene-btn:hover,.scene-btn.active{background:var(--rose);color:white;border-color:var(--rose);}
+
+/* ── RESPONSIVE ── */
+@media(max-width:600px){
+  .photo-grid{grid-template-columns:repeat(2,1fr);}
+  .memory-grid{gap:.45rem;}
+  .timeline::before{left:24px;}
+  .tl-item,.tl-item:nth-child(odd){flex-direction:row;text-align:left;}
+  .tl-item:nth-child(odd) .tl-card{align-items:flex-start;}
+  .counters-grid{grid-template-columns:1fr 1fr;}
+  #page-tabs{gap:.3rem;}
+  .page-tab{padding:.4rem .9rem;font-size:.78rem;}
+}
+@media(max-width:380px){.counters-grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<!-- FLOATING HEARTS -->
+<div id="hearts-bg"></div>
+
+<!-- YES SCREEN -->
+<div id="yes-screen">
+  <div class="confetti-emoji">🎉💕🌹</div>
+  <h2>¡Sí dijiste SÍ!</h2>
+  <p>Eres la persona más especial de mi mundo, Priscila.<br>Esto es solo el comienzo de algo hermoso. 💖</p>
+</div>
+
+<!-- POEM MODAL -->
+<div class="poem-modal" id="poem-modal">
+  <div class="poem-modal-box">
+    <h3>✍️ Agregar un poema</h3>
+    <input type="text" id="modal-title" placeholder="Título del poema…"/>
+    <textarea id="modal-body" placeholder="Escribe tu poema aquí…"></textarea>
+    <input type="text" id="modal-date" placeholder="Fecha (ej: Marzo 2026)"/>
+    <div class="modal-btns">
+      <button class="modal-cancel" onclick="closePoemModal()">Cancelar</button>
+      <button class="modal-save" onclick="savePoem()">Guardar 💌</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══ PAGE TABS ══ -->
+<div id="page-tabs">
+  <button class="page-tab active" onclick="showPage('main')">💕 Priscila</button>
+  <button class="page-tab" onclick="showPage('poem')">✦ Poemas</button>
+  <button class="page-tab" onclick="showPage('game')">🎮 Juego</button>
+  <button class="page-tab" onclick="showPage('flowers')">🌸 Nosotros</button>
+  <button class="page-tab" onclick="showPage('yugioh')">🃏 Fusión</button>
+  <button class="page-tab" onclick="showPage('stars')">🌌 Estrellas</button>
+  <button class="page-tab" onclick="showPage('margaritas')">🌼 Margaritas</button>
+</div>
+
+<!-- ══════════════════════════════════════
+     PAGE: MAIN
+══════════════════════════════════════ -->
+<div id="page-main" class="page active">
+
+  <!-- HERO -->
+  <div id="hero">
+    <div class="petal-ring">🌸</div>
+    <h1>Para ti,<br/><em>Priscila</em></h1>
+    <p class="subtitle">Hay algo que quiero preguntarte…</p>
+    <p class="scroll-hint">↓ Sigue leyendo ↓</p>
+  </div>
+
+  <!-- COUNTERS -->
+  <section id="counters-section">
+    <div class="section-label">⏳ Contando cada momento</div>
+    <h2>Lo que hemos vivido juntos</h2>
+    <p style="color:#a05068;font-size:.95rem;">Cada segundo a tu lado es un regalo, Priscila 💛</p>
+    <div class="counters-grid" id="counters-grid"></div>
+  </section>
+
+  <!-- PHOTOS -->
+  <section id="photos-section">
+    <div class="section-label">📸 Nuestros momentos</div>
+    <h2>Instantes que guardo en mi corazón</h2>
+    <p style="color:#a05068;font-size:.95rem;">Haz clic en cada marco para agregar una foto nuestra 💕</p>
+    <div class="photo-grid">
+      <label class="photo-slot" id="slot-1"><input type="file" accept="image/*" onchange="loadPhoto(event,this)"/><span class="icon">🌷</span><span>Foto 1</span><div class="photo-caption" id="cap-1"></div></label>
+      <label class="photo-slot" id="slot-2"><input type="file" accept="image/*" onchange="loadPhoto(event,this)"/><span class="icon">☀️</span><span>Foto 2</span><div class="photo-caption" id="cap-2"></div></label>
+      <label class="photo-slot" id="slot-3"><input type="file" accept="image/*" onchange="loadPhoto(event,this)"/><span class="icon">🌙</span><span>Foto 3</span><div class="photo-caption" id="cap-3"></div></label>
+      <label class="photo-slot" id="slot-4"><input type="file" accept="image/*" onchange="loadPhoto(event,this)"/><span class="icon">💫</span><span>Foto 4</span><div class="photo-caption" id="cap-4"></div></label>
+      <label class="photo-slot" id="slot-5"><input type="file" accept="image/*" onchange="loadPhoto(event,this)"/><span class="icon">🌸</span><span>Foto 5</span><div class="photo-caption" id="cap-5"></div></label>
+      <label class="photo-slot" id="slot-6"><input type="file" accept="image/*" onchange="loadPhoto(event,this)"/><span class="icon">💝</span><span>Foto 6</span><div class="photo-caption" id="cap-6"></div></label>
+    </div>
+    <div style="margin-top:1.5rem;display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;">
+      <input type="text" placeholder="Leyenda foto 1 🌷" oninput="updateCaption(1,this.value)" style="border:1.5px solid var(--blush);border-radius:10px;padding:.4rem .6rem;font-family:'Quicksand',sans-serif;font-size:.75rem;color:var(--deep);outline:none;background:white;"/>
+      <input type="text" placeholder="Leyenda foto 2 ☀️" oninput="updateCaption(2,this.value)" style="border:1.5px solid var(--blush);border-radius:10px;padding:.4rem .6rem;font-family:'Quicksand',sans-serif;font-size:.75rem;color:var(--deep);outline:none;background:white;"/>
+      <input type="text" placeholder="Leyenda foto 3 🌙" oninput="updateCaption(3,this.value)" style="border:1.5px solid var(--blush);border-radius:10px;padding:.4rem .6rem;font-family:'Quicksand',sans-serif;font-size:.75rem;color:var(--deep);outline:none;background:white;"/>
+      <input type="text" placeholder="Leyenda foto 4 💫" oninput="updateCaption(4,this.value)" style="border:1.5px solid var(--blush);border-radius:10px;padding:.4rem .6rem;font-family:'Quicksand',sans-serif;font-size:.75rem;color:var(--deep);outline:none;background:white;"/>
+      <input type="text" placeholder="Leyenda foto 5 🌸" oninput="updateCaption(5,this.value)" style="border:1.5px solid var(--blush);border-radius:10px;padding:.4rem .6rem;font-family:'Quicksand',sans-serif;font-size:.75rem;color:var(--deep);outline:none;background:white;"/>
+      <input type="text" placeholder="Leyenda foto 6 💝" oninput="updateCaption(6,this.value)" style="border:1.5px solid var(--blush);border-radius:10px;padding:.4rem .6rem;font-family:'Quicksand',sans-serif;font-size:.75rem;color:var(--deep);outline:none;background:white;"/>
+    </div>
+  </section>
+
+  <!-- REASONS -->
+  <section id="reasons-section">
+    <div class="section-label">💌 Mis razones</div>
+    <h2>Por qué me encantas, Priscila</h2>
+    <div class="reasons-grid">
+      <div class="reason-card"><div class="reason-number">🌹</div><h3>Tu sonrisa</h3><p>Es capaz de hacerme olvidar todo lo demás con un solo instante.</p></div>
+      <div class="reason-card"><div class="reason-number">✨</div><h3>Tu luz</h3><p>Entras a un lugar y lo cambias todo. Tu energía es contagiosa.</p></div>
+      <div class="reason-card"><div class="reason-number">🧠</div><h3>Tu inteligencia</h3><p>Me encanta cómo piensas, cómo ves el mundo, cómo me sorprendes.</p></div>
+      <div class="reason-card"><div class="reason-number">💬</div><h3>Tus palabras</h3><p>Hablar contigo es lo más fácil y lo más especial del mundo.</p></div>
+      <div class="reason-card"><div class="reason-number">🤍</div><h3>Tu corazón</h3><p>Tu bondad es de otro mundo, y es lo que más admiro de ti.</p></div>
+      <div class="reason-card"><div class="reason-number">🌙</div><h3>Tu presencia</h3><p>Estar cerca de ti es suficiente para sentirme en el lugar correcto.</p></div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline-section">
+    <div class="section-label">🗓️ Nuestra historia</div>
+    <h2>Los momentos que nos trajeron aquí</h2>
+    <p style="color:#a05068;font-size:.9rem;">Cada fecha, un recuerdo que vive en mi corazón 💛</p>
+    <div class="timeline">
+      <div class="tl-item"><div class="tl-dot">☕</div><div class="tl-card"><div class="tl-date">25 de noviembre, 2025</div><div class="tl-title">Te pedí salir por un café</div><div class="tl-desc">Fue el día en que me armé de valor y te pregunté. Desde ese momento, algo en mí cambió para siempre.</div></div></div>
+      <div class="tl-item"><div class="tl-dot">🌹</div><div class="tl-card"><div class="tl-date">10 de enero, 2026</div><div class="tl-title">Nuestra primera cita</div><div class="tl-desc">Esa noche confirmé lo que ya sospechaba: que quería seguir viéndote para siempre.</div></div></div>
+      <div class="tl-item"><div class="tl-dot">💋</div><div class="tl-card"><div class="tl-date">30 de enero, 2026</div><div class="tl-title">Nuestro primer beso</div><div class="tl-desc">El mundo se detuvo por un segundo. Y en ese segundo, supe que quería tus besos para toda la vida.</div></div></div>
+      <div class="tl-item"><div class="tl-dot">🌸</div><div class="tl-card"><div class="tl-date">13 de febrero, 2026</div><div class="tl-title">Nuestro primer momento especial 🌷</div><div class="tl-desc">Fue tierno, fue especial, fue completamente nuestro. Qué increíble es sentir esta sintonía contigo.</div></div></div>
+      <div class="tl-item"><div class="tl-dot">💝</div><div class="tl-card"><div class="tl-date">14 de febrero, 2026</div><div class="tl-title">San Valentín juntos</div><div class="tl-desc">El mejor sábado de mi vida, ya quería que todos los San Valentín fueran junto a ti.</div></div></div>
+      <div class="tl-item"><div class="tl-dot">🌙</div><div class="tl-card"><div class="tl-date">4 de marzo, 2026</div><div class="tl-title">La primera vez que dormimos juntos</div><div class="tl-desc">Despertar a tu lado fue la cosa más bonita que he sentido. Quisiera hacerlo todos los días 💫</div></div></div>
+      <div class="tl-item"><div class="tl-dot">🚑</div><div class="tl-card"><div class="tl-date">29 de marzo, 2026</div><div class="tl-title">Desde la primera noche enfermos juntos</div><div class="tl-desc">Despiertos enfermos a las 2 A.M., pero apoyarnos y reírnos como esposos me hizo desear que ese momento no terminara nunca jamás. 💫</div></div></div>
+      <div class="tl-item"><div class="tl-dot">☔</div><div class="tl-card"><div class="tl-date">11 de abril, 2026</div><div class="tl-title">Desde ese sábado que llovío</div><div class="tl-desc">Ese 11 de abril que nos la pasamos encerrados, todo Querétaro inundado y nosotros viviendo nuestro amor a plenitud. 💫</div></div></div>
+      <div class="tl-item"><div class="tl-dot">💍</div><div class="tl-card"><div class="tl-date">Hoy</div><div class="tl-title">Un día super importante que estaba esperando</div><div class="tl-desc">Porque hoy quiero preguntarte algo que cambiará nuestra historia para siempre… 💕</div></div></div>
+    </div>
+  </section>
+
+  <!-- THE QUESTION -->
+  <section id="question-section">
+    <div class="section-label">💍 La pregunta</div>
+    <p class="big-question">Priscila…<br/>¿Quieres ser<br/><em>mi novia?</em></p>
+    <div class="btn-group">
+      <button class="btn-yes" onclick="sayYes()">💖 ¡Sí, quiero!</button>
+      <button class="btn-no" id="btn-no" onmouseover="runAway()" ontouchstart="runAway()">Tal vez no…</button>
+    </div>
+  </section>
+
+</div><!-- end page-main -->
+
+<!-- ══════════════════════════════════════
+     PAGE: POEM
+══════════════════════════════════════ -->
+<div id="page-poem" class="page">
+  <div class="poem-tab-hero">
+    <div style="font-size:2.5rem;margin-bottom:.8rem;">🌹</div>
+    <h1>Mis poemas para ti</h1>
+    <p>Palabras que solo existen porque tú existes, Priscila</p>
+  </div>
+  <div class="poem-cards-wrap">
+    <section id="poembook-section" style="padding:1rem 0 2rem;">
+      <div class="poembook-tabs" id="poem-tabs"></div>
+      <div id="poem-pages"></div>
+      <button class="poem-add-btn" onclick="openPoemModal()">✍️ Agregar un poema tuyo</button>
+    </section>
+  </div>
+</div><!-- end page-poem -->
+
+<!-- ══════════════════════════════════════
+     PAGE: GAME
+══════════════════════════════════════ -->
+<div id="page-game" class="page">
+  <div class="game-tab-hero">
+    <div style="font-size:2.5rem;margin-bottom:.8rem;">🎮</div>
+    <h1>Juego de memoria del amor</h1>
+    <p>Encuentra todos los pares escondidos 💌 ¡Buena suerte, Priscila!</p>
+  </div>
+  <div class="game-wrap">
+    <div class="game-stats">
+      <span>Intentos: <b id="moves">0</b></span>
+      <span>Pares: <b id="pairs">0</b>/8</span>
+    </div>
+    <div class="memory-grid" id="memory-grid"></div>
+    <button class="btn-restart" onclick="initGame()">🔄 Jugar de nuevo</button>
+    <div id="game-win">
+      <p>🎉 ¡Lo lograste, Priscila!<br/>Igual que en el amor,<br/>¡la paciencia siempre tiene su recompensa! 💖</p>
+    </div>
+  </div>
+</div><!-- end page-game -->
+
+<script>
+/* ── FLOATING HEARTS ── */
+const floatEmojis=['💕','🌸','💗','🌹','💖','✨','🌷','💝','💘', '💓', '💞', '💐'];
+const bg=document.getElementById('hearts-bg');
+for(let i=0;i<28;i++){
+  const h=document.createElement('div');h.className='hrt';
+  h.textContent=floatEmojis[Math.floor(Math.random()*floatEmojis.length)];
+  h.style.left=Math.random()*100+'%';h.style.fontSize=(0.8+Math.random()*1.6)+'rem';
+  const dur=8+Math.random()*14;h.style.animationDuration=dur+'s';h.style.animationDelay=(Math.random()*dur)+'s';
+  bg.appendChild(h);
+}
+
+/* ── COUNTERS ── */
+const milestones=[
+  {date:'2025-11-25',icon:'☕',event:'Desde que te pedí un café',sentence:'Fue el 25 de noviembre cuando me armé de valor. Desde ese día, eres lo primero que pienso cada mañana.'},
+  {date:'2026-01-10',icon:'🌹',event:'Desde nuestra primera cita',sentence:'El 10 de enero que te vi por primera vez. Desde entonces no he podido dejar de pensar en ti.'},
+  {date:'2026-01-30',icon:'💋',event:'Desde nuestro primer beso',sentence:'El 30 de enero el mundo se detuvo un segundo. Ese beso me robó el corazón para siempre.'},
+  {date:'2026-02-13',icon:'🌸',event:'Desde nuestro primer momento especial',sentence:'Desde ese día eres mi adiccion u//u.'},
+  {date:'2026-02-14',icon:'💝',event:'Desde nuestro primer San Valentín',sentence:'El 14 de febrero, cuando nos dijimos el primer te amo, mi vida cobró un sentido nuevo. Todo lo hermoso es gracias a ti, Priscila.'},
+  {date:'2026-03-04',icon:'🌙',event:'Desde la primera noche juntos',sentence:'El 4 de marzo desperté a tu lado y quise que ese momento no terminara nunca jamás.'},
+  {date:'2026-03-29',icon:'🚑',event:'Desde la primera noche enfermos juntos',sentence:'Ese 29 de marzo despertamos enfermos, pero apoyarnos y reírnos como esposos me hizo desear que ese momento no terminara nunca jamás.'},
+  {date:'2026-04-11',icon:'☔',event:'Desde ese sábado que llovío',sentence:'Ese 11 de abril que nos la pasamos encerrados, todo Querétaro inundado y nosotros viviendo nuestro amor a plenitud'},
+];
+function timeSince(ds){
+  let diff=Math.floor((new Date()-new Date(ds+'T00:00:00'))/1000);
+  const d=Math.floor(diff/86400);diff%=86400;
+  const h=Math.floor(diff/3600);diff%=3600;
+  const m=Math.floor(diff/60);const s=diff%60;
+  return{d,h,m,s};
+}
+function buildCounters(){
+  const grid=document.getElementById('counters-grid');grid.innerHTML='';
+  milestones.forEach((ml,idx)=>{
+    const t=timeSince(ml.date);
+    const p=ml.date.split('-');
+    const card=document.createElement('div');card.className='counter-card';
+    card.innerHTML=`<div class="counter-icon">${ml.icon}</div>
+      <div class="counter-event">${ml.event}</div>
+      <div class="counter-since">desde el ${p[2]}/${p[1]}/${p[0]}</div>
+      <div class="counter-numbers">
+        <div class="cnt-box"><span class="cnt-num" id="d${idx}">${t.d}</span><span class="cnt-label">días</span></div>
+        <div class="cnt-box"><span class="cnt-num" id="h${idx}">${t.h}</span><span class="cnt-label">horas</span></div>
+        <div class="cnt-box"><span class="cnt-num" id="m${idx}">${t.m}</span><span class="cnt-label">min</span></div>
+        <div class="cnt-box"><span class="cnt-num" id="s${idx}">${t.s}</span><span class="cnt-label">seg</span></div>
+      </div>
+      <div class="counter-sentence">${ml.sentence}</div>`;
+    grid.appendChild(card);
+  });
+}
+buildCounters();
+setInterval(()=>{
+  milestones.forEach((ml,idx)=>{
+    const t=timeSince(ml.date);
+    const keys=[['d',t.d],['h',t.h],['m',t.m],['s',t.s]];
+    keys.forEach(([k,v])=>{const el=document.getElementById(k+idx);if(el)el.textContent=v;});
+  });
+},1000);
+
+/* ── SCROLL REVEAL ── */
+function revealOnScroll(sel){
+  const els=document.querySelectorAll(sel);
+  const obs=new IntersectionObserver(entries=>{
+    entries.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('visible'),i*120);obs.unobserve(e.target);}});
+  },{threshold:.1});
+  els.forEach(el=>obs.observe(el));
+}
+revealOnScroll('.reason-card');
+revealOnScroll('.tl-item');
+revealOnScroll('.counter-card');
+
+/* ── PHOTOS ── */
+function loadPhoto(e,input){
+  const file=e.target.files[0];if(!file)return;
+  const slot=input.closest('.photo-slot');
+  const reader=new FileReader();
+  reader.onload=ev=>{
+    let img=slot.querySelector('img');
+    if(!img){img=document.createElement('img');slot.appendChild(img);}
+    img.src=ev.target.result;
+    slot.querySelector('.icon')&&(slot.querySelector('.icon').style.display='none');
+    slot.querySelectorAll('span:not(.icon)').forEach(s=>s.style.display='none');
+    const cap=slot.querySelector('.photo-caption');
+    if(cap&&cap.textContent.trim())cap.style.display='block';
+  };
+  reader.readAsDataURL(file);
+}
+function updateCaption(n,val){
+  const cap=document.getElementById('cap-'+n);
+  const slot=document.getElementById('slot-'+n);
+  if(!cap)return;
+  cap.textContent=val;
+  cap.style.display=(val.trim()&&slot.querySelector('img'))?'block':'none';
+}
+
+/* ── POEM BOOK ── */
+const defaultPoems=[
+  {title:'Entre enero y la eterninad',body:`Desde aquel diez de enero, el reloj se rompió,,\nnos lanzamos al vacío sin red ni temor\nNo somos de este mundo, somos digital bath,\nfirmando en el alma un “sí” que no da marcha atrás.\n\nTus ojos son minerva, un templo de fe,\nen este viaje eterno que apenas ayer empecé.\nVamos tan rápido que el aire se siente azul,\nun beware al silencio, solo quiero tu luz.\n\nSé que el mundo afuera se mueve lento y gris,\npero aquí, en nuestro passenger, soy tan feliz.\nCaminemos al altar, sin freno ni adiós,\nporque el destino, mi vida, nos susurró a los dos.`,date:'Noviembre 2025'},
+  {title:'Nuestro Sábado',body:`Eran las dos de la mañana y el cuerpo pesaba,\npero entre fiebre y risas, el dolor no importaba.\nComo en entombed, protegidos del frío,\nnos cuidamos el alma, tú la tuya y yo el mío.\n\nUn sábado eterno, flotando en el aire,\nun amor tan sextape, sin miedo a fallarle.\nParecíamos esposos, en la salud y el mal,\ncon esa risa intacta, tan pura y real.\n\n Desde el diez de enero, todo es propulsión,\nun rocket skates directo al corazón.\nQuiero estas madrugadas, la vida entera\nser tu refugio, tu paz y tu hoguera.
+\n`,date:'Enero 2026'},
+  {title:'Amor Oxigenado',body:`Eran las dos de la mañana, entre fiebre y desvelo,\npero ni estar enfermos nos quitaba el anhelo.\nNos cuidamos como esposos, en la salud y el mal,\ncon una sinfonía de pedos... algo muy natural.\n\nTirados en la cama, riendo sin parar,\ncada gas era un trueno que nos hacía vibrar.\nSi nos amamos así, entre risas y olores,\nel futuro es nuestro, sin miedos ni temores.\n\nPorque el amor de verdad no solo es de revista,\nes tirarse un pedito y que nadie se resista.\nDesde el 10 de enero hasta ese sábado fatal,\neres mi pareja, mi cómplice... ¡y mi gas natural!`,date:'Marzo 2026'},
+  {title:'Sábado lluvioso',body:`El cielo se caía, el gris era el color, pero adentro del cuarto sobraba el calor.\nEntre besos mojados y risas sin fin,\nnuestro sábado juntos fue un tremendo festín.\nHicimos de todo, menos ver el reloj,\nentre risas y mimos, nos sobró la pasión.\n\nTus labios, la lluvia, tu forma de amar...\n¡un “combo completo” que no quiero soltar!\nSanti y Ana Sofi, con aire de artistas,\nme acordé de una escena de pura locura:\ncasi tiran la mesa frente a nuestras vistas.\n\nJusto en ese susto la lluvia estalló,\nel cielo de pronto con fuerza bajó,\ny nosotros dos, lejos de ese pendiente,\nnos amamos más que toda la gente.\n\nQué suerte la mía, qué bendición tan rara,\nriendo de chistes rancios a carcajadas.\nAmo estar contigo, sea lluvia o sea sol,\neres mi pista favorita y mi mejor humor.`,date:'Marzo 2026'},
+  {title:'Dormirme a tu lado',body:`Hay cosas que no tienen precio\ny una de ellas descubrí:\ndormir escuchando tu respirar\ncon tu calor junto a mí.\n\nEl mundo puede ser ruidoso,\npuede ser frío y cruel,\npero a tu lado, Priscila,\ntodo se vuelve miel.`,date:'Marzo 2026'},
+  {title:'Tu sonrisa',body:`Si tuviera que elegir\nuna sola cosa del mundo,\nelegiría tu sonrisa,\nque me llega hasta lo más profundo.\n\nNo necesito más sol\ncuando tú estás cerca de mí.\nTu sonrisa es todo el verano,\nPriscila, mi flor de aquí.`,date:'Enero 2026'},
+];
+let poems=[...defaultPoems];
+function renderPoems(){
+  const tabs=document.getElementById('poem-tabs');
+  const pages=document.getElementById('poem-pages');
+  tabs.innerHTML='';pages.innerHTML='';
+  poems.forEach((p,i)=>{
+    const tab=document.createElement('button');
+    tab.className='ptab'+(i===0?' active':'');
+    tab.textContent=p.title;tab.onclick=()=>showPoem(i);
+    tabs.appendChild(tab);
+    const page=document.createElement('div');
+    page.className='poem-page'+(i===0?' active':'');
+    page.innerHTML=`<div class="poem-title">🌹 ${p.title}</div><div class="poem-body">${p.body}</div><div class="poem-date">${p.date}</div>`;
+    pages.appendChild(page);
+  });
+}
+function showPoem(idx){
+  document.querySelectorAll('.ptab').forEach((t,i)=>t.classList.toggle('active',i===idx));
+  document.querySelectorAll('.poem-page').forEach((p,i)=>p.classList.toggle('active',i===idx));
+}
+function openPoemModal(){document.getElementById('poem-modal').classList.add('open');}
+function closePoemModal(){
+  document.getElementById('poem-modal').classList.remove('open');
+  ['modal-title','modal-body','modal-date'].forEach(id=>document.getElementById(id).value='');
+}
+function savePoem(){
+  const title=document.getElementById('modal-title').value.trim()||'Sin título';
+  const body=document.getElementById('modal-body').value.trim()||'…';
+  const date=document.getElementById('modal-date').value.trim()||'';
+  poems.push({title,body,date});renderPoems();showPoem(poems.length-1);closePoemModal();
+}
+renderPoems();
+
+/* ── NO BUTTON RUNS AWAY ── */
+function runAway(){
+  const btn=document.getElementById('btn-no');
+  btn.style.position='fixed';btn.style.zIndex='100';
+  btn.style.left=Math.random()*(window.innerWidth-btn.offsetWidth-20)+'px';
+  btn.style.top=Math.random()*(window.innerHeight-btn.offsetHeight-20)+'px';
+}
+
+/* ── YES ── */
+function sayYes(){document.getElementById('yes-screen').classList.add('active');launchCelebration();}
+function launchCelebration(){
+  const cel=['💖','🌸','✨','🎉','💕','🌹','🥂','💝'];
+  for(let i=0;i<60;i++){
+    setTimeout(()=>{
+      const h=document.createElement('div');
+      h.style.cssText=`position:fixed;left:${Math.random()*100}vw;top:-40px;font-size:${1.5+Math.random()*2}rem;z-index:1000;animation:floatUp ${3+Math.random()*3}s linear forwards;pointer-events:none;`;
+      h.textContent=cel[Math.floor(Math.random()*cel.length)];
+      document.body.appendChild(h);setTimeout(()=>h.remove(),6000);
+    },i*80);
+  }
+}
+
+/* ── MEMORY GAME ── */
+const gameEmojis=['💖','🌹','🌸','💌','✨','🌙','🎶','💍'];
+let flipped=[],matched=0,moves=0,lock=false;
+function initGame(){
+  const grid=document.getElementById('memory-grid');
+  grid.innerHTML='';flipped=[];matched=0;moves=0;lock=false;
+  document.getElementById('moves').textContent=0;
+  document.getElementById('pairs').textContent=0;
+  document.getElementById('game-win').style.display='none';
+  [...gameEmojis,...gameEmojis].sort(()=>Math.random()-.5).forEach(emoji=>{
+    const card=document.createElement('div');card.className='mem-card';card.dataset.emoji=emoji;
+    card.innerHTML=`<div class="mem-inner"><div class="mem-front">💕</div><div class="mem-back">${emoji}</div></div>`;
+    card.addEventListener('click',()=>flipCard(card));
+    grid.appendChild(card);
+  });
+}
+function flipCard(card){
+  if(lock||card.classList.contains('flipped')||card.classList.contains('matched'))return;
+  card.classList.add('flipped');flipped.push(card);
+  if(flipped.length===2){
+    moves++;document.getElementById('moves').textContent=moves;lock=true;
+    const[a,b]=flipped;
+    if(a.dataset.emoji===b.dataset.emoji){
+      a.classList.add('matched');b.classList.add('matched');
+      matched++;document.getElementById('pairs').textContent=matched;
+      flipped=[];lock=false;
+      if(matched===gameEmojis.length)setTimeout(()=>{document.getElementById('game-win').style.display='block';launchCelebration();},500);
+    }else{
+      setTimeout(()=>{
+        a.classList.add('wrong');b.classList.add('wrong');
+        setTimeout(()=>{a.classList.remove('flipped','wrong');b.classList.remove('flipped','wrong');flipped=[];lock=false;},500);
+      },700);
+    }
+  }
+}
+initGame();
+</script>
+<!-- ══════════════════════════════════════
+     PAGE: FLOWERS
+══════════════════════════════════════ -->
+<div id="page-flowers" class="page">
+  <div id="flower-scene" onclick="toggleDusk()">
+
+    <!-- Sky -->
+    <div class="sky" id="sky"></div>
+
+    <!-- Sun -->
+    <div class="sun" id="sun"></div>
+
+    <!-- Clouds -->
+    <div class="cloud cloud-1" style="left:-200px"></div>
+    <div class="cloud cloud-2" style="left:30%"></div>
+    <div class="cloud cloud-3" style="left:60%"></div>
+
+    <!-- Hills -->
+    <div class="hills">
+      <div class="hill hill-back"></div>
+      <div class="hill hill-mid"></div>
+      <div class="hill hill-front"></div>
+    </div>
+
+    <!-- Path -->
+    <div class="path"></div>
+
+    <!-- Flowers layer -->
+    <div class="flowers-row" id="flowers-row"></div>
+
+    <!-- Couple silhouettes -->
+    <div class="couple" id="couple">
+      <div class="couple-heart">💕</div>
+      <!-- Him -->
+      <div class="silhouette" id="sil-him" style="position:relative;">
+        <div class="sil-head" style="width:22px;height:22px;"></div>
+        <div class="sil-body" style="width:18px;height:28px;margin-top:1px;"></div>
+        <div class="sil-legs">
+          <div class="sil-leg" style="width:7px;height:22px;animation:legSwing 1.2s ease-in-out infinite;"></div>
+          <div class="sil-leg" style="width:7px;height:22px;animation:legSwing 1.2s ease-in-out infinite reverse;"></div>
+        </div>
+        <div class="arm arm-his"></div>
+        <div class="name-tag" style="right:100%;margin-right:4px;white-space:nowrap;">Lalo 💙</div>
+      </div>
+      <!-- Her -->
+      <div class="silhouette" id="sil-her" style="position:relative;">
+        <div class="sil-head" style="width:20px;height:20px;position:relative;">
+          <div class="sil-hair"></div>
+        </div>
+        <div class="sil-dress" style="width:24px;height:32px;margin-top:1px;"></div>
+        <div class="arm arm-hers"></div>
+        <div class="name-tag" style="left:100%;margin-left:4px;white-space:nowrap;">Priscila 🌸</div>
+      </div>
+    </div>
+
+    <!-- Butterflies -->
+    <div class="butterfly" id="bf1" style="left:20%;top:40%;">🦋</div>
+    <div class="butterfly" id="bf2" style="left:65%;top:50%;">🦋</div>
+    <div class="butterfly" id="bf3" style="left:45%;top:35%;">🌸</div>
+
+    <!-- Controls -->
+    <div class="scene-controls">
+      <button class="scene-btn" id="btn-day" onclick="setDay(event)">☀️ Día</button>
+      <button class="scene-btn active" id="btn-dusk" onclick="setDusk(event)">🌅 Atardecer</button>
+      <button class="scene-btn" id="btn-future" onclick="setFuture(event)">🏡 Futuro</button>
+    </div>
+
+    <!-- House (future scene) -->
+    <div id="future-house" style="display:none;position:absolute;bottom:18%;left:50%;transform:translateX(-50%);z-index:2;">
+      <svg viewBox="0 0 160 130" width="200" height="160" xmlns="http://www.w3.org/2000/svg">
+        <!-- Smoke from chimney -->
+        <ellipse cx="126" cy="22" rx="4" ry="6" fill="#ccc" opacity=".4">
+          <animate attributeName="cy" values="22;10;22" dur="3s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values=".4;0;.4" dur="3s" repeatCount="indefinite"/>
+        </ellipse>
+        <ellipse cx="124" cy="14" rx="5" ry="7" fill="#bbb" opacity=".3">
+          <animate attributeName="cy" values="14;2;14" dur="3.5s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values=".3;0;.3" dur="3.5s" repeatCount="indefinite"/>
+        </ellipse>
+        <!-- Chimney -->
+        <rect x="120" y="28" width="12" height="18" rx="2" fill="#8b5e3c"/>
+        <rect x="118" y="26" width="16" height="5" rx="2" fill="#6b4226"/>
+        <!-- Roof -->
+        <polygon points="10,62 80,8 150,62" fill="#c0392b"/>
+        <polygon points="10,62 80,8 150,62" fill="none" stroke="#922b21" stroke-width="2"/>
+        <!-- Roof shading -->
+        <polygon points="80,8 150,62 80,62" fill="#922b21" opacity=".2"/>
+        <!-- Wall -->
+        <rect x="18" y="60" width="124" height="68" rx="4" fill="#f5e6d0"/>
+        <rect x="18" y="60" width="124" height="68" rx="4" fill="none" stroke="#d4a96a" stroke-width="2"/>
+        <!-- Brick lines subtle -->
+        <line x1="18" y1="80" x2="142" y2="80" stroke="#e0c9a6" stroke-width="1" opacity=".5"/>
+        <line x1="18" y1="100" x2="142" y2="100" stroke="#e0c9a6" stroke-width="1" opacity=".5"/>
+        <!-- Door -->
+        <rect x="64" y="96" width="32" height="32" rx="4" fill="#8b5e3c"/>
+        <rect x="64" y="96" width="32" height="32" rx="4" fill="none" stroke="#6b4226" stroke-width="1.5"/>
+        <!-- Door arch top -->
+        <path d="M64,100 Q80,88 96,100" fill="#a0714a" stroke="#6b4226" stroke-width="1.5"/>
+        <!-- Door knob -->
+        <circle cx="92" cy="114" r="2.5" fill="#f0c040"/>
+        <!-- Window left -->
+        <rect x="26" y="72" width="30" height="24" rx="3" fill="#a8d8f0" stroke="#d4a96a" stroke-width="1.5"/>
+        <line x1="41" y1="72" x2="41" y2="96" stroke="#d4a96a" stroke-width="1"/>
+        <line x1="26" y1="84" x2="56" y2="84" stroke="#d4a96a" stroke-width="1"/>
+        <!-- Window left curtain -->
+        <path d="M26,72 Q33,78 33,96" fill="#ffb3c6" opacity=".5"/>
+        <path d="M56,72 Q49,78 49,96" fill="#ffb3c6" opacity=".5"/>
+        <!-- Window right -->
+        <rect x="104" y="72" width="30" height="24" rx="3" fill="#a8d8f0" stroke="#d4a96a" stroke-width="1.5"/>
+        <line x1="119" y1="72" x2="119" y2="96" stroke="#d4a96a" stroke-width="1"/>
+        <line x1="104" y1="84" x2="134" y2="84" stroke="#d4a96a" stroke-width="1"/>
+        <!-- Window right curtain -->
+        <path d="M104,72 Q111,78 111,96" fill="#ffb3c6" opacity=".5"/>
+        <path d="M134,72 Q127,78 127,96" fill="#ffb3c6" opacity=".5"/>
+        <!-- Window glow (light inside) -->
+        <rect x="27" y="73" width="28" height="22" rx="2" fill="#fff9c4" opacity=".35"/>
+        <rect x="105" y="73" width="28" height="22" rx="2" fill="#fff9c4" opacity=".35"/>
+        <!-- Garden path -->
+        <ellipse cx="80" cy="130" rx="28" ry="6" fill="#d4a96a" opacity=".5"/>
+        <!-- Small flowers by door -->
+        <circle cx="60" cy="124" r="4" fill="#e91e8c" opacity=".8"/>
+        <circle cx="60" cy="124" r="2" fill="#ffb3c6"/>
+        <line x1="60" y1="128" x2="60" y2="134" stroke="#4caf50" stroke-width="1.5"/>
+        <ellipse cx="57" cy="130" rx="4" ry="2.5" fill="#4caf50" opacity=".7" transform="rotate(-20 57 130)"/>
+        <circle cx="100" cy="124" r="4" fill="#ff9800" opacity=".8"/>
+        <circle cx="100" cy="124" r="2" fill="#ffe082"/>
+        <line x1="100" y1="128" x2="100" y2="134" stroke="#4caf50" stroke-width="1.5"/>
+        <ellipse cx="103" cy="130" rx="4" ry="2.5" fill="#4caf50" opacity=".7" transform="rotate(20 103 130)"/>
+        <!-- Heart above door -->
+        <text x="76" y="94" font-size="10" fill="#e8647a" opacity=".9">💕</text>
+        <!-- "Nuestro hogar" sign -->
+        <rect x="52" y="64" width="56" height="14" rx="4" fill="#8b5e3c" opacity=".85"/>
+        <text x="80" y="74" font-size="6.5" fill="#fff9e6" text-anchor="middle" font-family="Georgia,serif" font-style="italic">Nuestro hogar</text>
+      </svg>
+    </div>
+
+    <!-- Caption -->
+    <div class="scene-caption" id="scene-caption">"Contigo, hasta el campo más simple se vuelve mágico" 🌸</div>
+
+  </div>
+</div>
+
+<script>
+/* ── PAGE SWITCHING ── */
+function showPage(name){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.page-tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById('page-'+name).classList.add('active');
+  const tabs=document.querySelectorAll('.page-tab');
+  const idx={main:0,poem:1,game:2,flowers:3,yugioh:4,stars:5,margaritas:6}[name];
+  if(tabs[idx]) tabs[idx].classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+  if(name==='game') initGame();
+  if(name==='flowers') startFlowerScene();
+}
+
+/* ── FLOWER SCENE ── */
+let flowerSceneStarted=false;
+let duskMode=false;
+
+const flowerColors=[
+  {head:'#ff6b9d',glow:'#ff6b9d'},{head:'#ff9eb5',glow:'#ff9eb5'},
+  {head:'#fff176',glow:'#ffe082'},{head:'#ffffff',glow:'#f8bbd0'},
+  {head:'#ce93d8',glow:'#ce93d8'},{head:'#80cbc4',glow:'#80cbc4'},
+  {head:'#ffab40',glow:'#ffab40'},{head:'#ef9a9a',glow:'#ef9a9a'},
+];
+const captions=[
+  '"Contigo, hasta el campo más simple se vuelve mágico" 🌸',
+  '"Cada flor que pisa tu mano tiene suerte" 🌷',
+  '"Quiero correr contigo en todos los campos del mundo" 💕',
+  '"Tú eres mi campo de flores favorito, Priscila" 🌼',
+  '"Con tu mano en la mía, todo el mundo se siente bien" 🌸',
+  '"Algún día, este hogar será nuestro" 🏡',
+  '"Quiero llegar a casa y que seas tú quien me reciba" 💛',
+  '"Contigo quiero construir cada rincón de mi vida" 🌿',
+];
+
+function startFlowerScene(){
+  if(flowerSceneStarted) return;
+  flowerSceneStarted=true;
+  buildFlowers();
+  buildPetals();
+  animateButterflies();
+  cycleCaption();
+  setDusk(); // start in dusk mode
+}
+
+function buildFlowers(){
+  const row=document.getElementById('flowers-row');
+  row.innerHTML='';
+  const scene=document.getElementById('flower-scene');
+  const W=scene.offsetWidth||window.innerWidth;
+  const count=Math.floor(W/22)+8;
+  for(let i=0;i<count;i++){
+    const col=flowerColors[Math.floor(Math.random()*flowerColors.length)];
+    const stemH=30+Math.random()*40;
+    const headS=10+Math.random()*12;
+    const left=(i/(count-1))*100;
+    const delay=Math.random()*3;
+    const f=document.createElement('div');
+    f.className='flower';
+    f.style.cssText=`left:${left}%;animation:sway ${2+Math.random()*2}s ease-in-out ${delay}s infinite;`;
+    f.innerHTML=`
+      <div class="flower-head" style="width:${headS}px;height:${headS}px;background:${col.head};box-shadow:0 0 8px 2px ${col.glow}44;"></div>
+      <div class="flower-stem" style="height:${stemH}px;"></div>`;
+    row.appendChild(f);
+  }
+}
+
+function buildPetals(){
+  const scene=document.getElementById('flower-scene');
+  const petalColors=['#ffb3c6','#ffd6e0','#fff0f3','#ce93d8','#ffe082','#ffffff','#f48fb1'];
+  for(let i=0;i<18;i++){
+    const p=document.createElement('div');
+    p.className='petal';
+    const s=6+Math.random()*10;
+    const c=petalColors[Math.floor(Math.random()*petalColors.length)];
+    const dur=6+Math.random()*8;
+    const delay=Math.random()*10;
+    p.style.cssText=`left:${Math.random()*100}%;width:${s}px;height:${s}px;background:${c};animation-duration:${dur}s;animation-delay:${delay}s;`;
+    scene.appendChild(p);
+  }
+}
+
+function animateButterflies(){
+  ['bf1','bf2','bf3'].forEach((id,i)=>{
+    const bf=document.getElementById(id);
+    if(!bf)return;
+    const dur=4+i*2;
+    bf.style.animation=`butterflyFloat ${dur}s ease-in-out ${i*1.5}s infinite`;
+  });
+}
+
+let captionIdx=0;
+function cycleCaption(){
+  const el=document.getElementById('scene-caption');
+  if(!el)return;
+  setInterval(()=>{
+    el.style.opacity='0';
+    el.style.transition='opacity .6s';
+    setTimeout(()=>{
+      captionIdx=(captionIdx+1)%captions.length;
+      el.textContent=captions[captionIdx];
+      el.style.opacity='1';
+    },600);
+  },4000);
+}
+
+function setDay(e){
+  if(e){e.stopPropagation();}
+  duskMode=false;
+  const sky=document.getElementById('sky');
+  sky.classList.remove('dusk');
+  sky.style.background='';
+  const sun=document.getElementById('sun');
+  sun.style.top='10%';
+  sun.style.background='radial-gradient(circle,#fff9c4,#ffd54f)';
+  sun.style.boxShadow='0 0 40px 20px rgba(255,213,79,.4)';
+  document.getElementById('future-house').style.display='none';
+  document.getElementById('couple').style.bottom='18%';
+  document.getElementById('couple').style.zIndex='3';
+  document.querySelectorAll('.name-tag').forEach(t=>t.style.bottom='-22px');
+  document.getElementById('btn-day').classList.add('active');
+  document.getElementById('btn-dusk').classList.remove('active');
+  document.getElementById('btn-future').classList.remove('active');
+}
+function setDusk(e){
+  if(e){e.stopPropagation();}
+  duskMode=true;
+  const sky=document.getElementById('sky');
+  sky.classList.add('dusk');
+  sky.style.background='';
+  const sun=document.getElementById('sun');
+  sun.style.top='10%';
+  sun.style.background='radial-gradient(circle,#ffe0b2,#ff8a65)';
+  sun.style.boxShadow='0 0 60px 30px rgba(255,138,101,.5)';
+  document.getElementById('future-house').style.display='none';
+  document.getElementById('couple').style.bottom='18%';
+  document.getElementById('couple').style.zIndex='3';
+  document.querySelectorAll('.name-tag').forEach(t=>t.style.bottom='-22px');
+  document.getElementById('btn-dusk').classList.add('active');
+  document.getElementById('btn-day').classList.remove('active');
+  document.getElementById('btn-future').classList.remove('active');
+}
+function setFuture(e){
+  if(e){e.stopPropagation();}
+  duskMode=false;
+  const sky=document.getElementById('sky');
+  sky.classList.remove('dusk');
+  sky.style.background='linear-gradient(180deg,#ffb347 0%,#ff7f50 35%,#ffd700 65%,#ffe4b5 100%)';
+  const sun=document.getElementById('sun');
+  sun.style.top='58%';
+  sun.style.background='radial-gradient(circle,#fff3b0,#ff8c00)';
+  sun.style.boxShadow='0 0 80px 40px rgba(255,140,0,.5)';
+  const house=document.getElementById('future-house');
+  house.style.display='block';
+  house.style.zIndex='2';
+  document.getElementById('couple').style.bottom='6%';
+  document.getElementById('couple').style.zIndex='4';
+  // Move name tags above the silhouettes so they don't overlap the caption
+  document.querySelectorAll('.name-tag').forEach(t=>{ t.style.bottom='auto'; t.style.top='-20px'; });
+  document.getElementById('btn-future').classList.add('active');
+  document.getElementById('btn-day').classList.remove('active');
+  document.getElementById('btn-dusk').classList.remove('active');
+}
+function toggleDusk(){
+  const dayActive=document.getElementById('btn-day').classList.contains('active');
+  const duskActive=document.getElementById('btn-dusk').classList.contains('active');
+  if(dayActive) setDusk();
+  else if(duskActive) setFuture();
+  else setDay();
+}
+
+/* ── LEG SWING ANIMATION ── */
+const legStyle=document.createElement('style');
+legStyle.textContent=`@keyframes legSwing{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(12deg)}}`;
+document.head.appendChild(legStyle);
+</script>
+
+<!-- ══════════════════════════════════════
+     PAGE: YUGIOH FUSION
+══════════════════════════════════════ -->
+<style>
+/* ── YUGIOH PAGE ── */
+#page-yugioh{background:radial-gradient(ellipse at 50% 0%,#1a0a2e 0%,#0d0520 60%,#000 100%);min-height:calc(100vh - 62px);padding:2rem 1rem 4rem;}
+.ygo-title{text-align:center;font-family:'Playfair Display',serif;font-size:clamp(1.6rem,5vw,2.6rem);color:#f0d060;text-shadow:0 0 20px #f0d060aa,0 0 40px #f0a000aa;margin-bottom:.3rem;padding-top:1.5rem;}
+.ygo-subtitle{text-align:center;font-size:.85rem;color:#c8a8e0;letter-spacing:.15em;text-transform:uppercase;margin-bottom:2.5rem;}
+
+/* Cards layout */
+.ygo-arena{display:flex;align-items:center;justify-content:center;gap:1.5rem;flex-wrap:wrap;margin-bottom:2rem;}
+.ygo-plus{font-size:2.5rem;color:#f0d060;text-shadow:0 0 16px #f0d060;font-weight:700;align-self:center;flex-shrink:0;}
+.ygo-arrow{font-size:2rem;color:#c0a0ff;text-shadow:0 0 12px #c0a0ffaa;align-self:center;flex-shrink:0;}
+
+/* The card itself */
+.ygo-card{width:220px;flex-shrink:0;border-radius:12px;overflow:hidden;box-shadow:0 0 30px rgba(0,0,0,.8),inset 0 0 0 2px rgba(255,255,255,.1);position:relative;cursor:pointer;transition:transform .3s,box-shadow .3s;}
+.ygo-card:hover{transform:translateY(-8px) scale(1.03);box-shadow:0 0 50px rgba(200,160,255,.5),0 0 80px rgba(200,160,255,.2);}
+.ygo-card.light-card{box-shadow:0 0 30px rgba(255,220,80,.4),inset 0 0 0 2px rgba(255,220,80,.3);}
+.ygo-card.light-card:hover{box-shadow:0 0 60px rgba(255,220,80,.7),0 0 100px rgba(255,220,80,.3);}
+.ygo-card.dark-card{box-shadow:0 0 30px rgba(160,80,255,.4),inset 0 0 0 2px rgba(160,80,255,.3);}
+.ygo-card.dark-card:hover{box-shadow:0 0 60px rgba(160,80,255,.7),0 0 100px rgba(160,80,255,.3);}
+.ygo-card.fusion-card{box-shadow:0 0 40px rgba(255,100,120,.5),inset 0 0 0 2px rgba(255,180,100,.4);}
+.ygo-card.fusion-card:hover{box-shadow:0 0 80px rgba(255,100,120,.8),0 0 120px rgba(255,180,100,.3);}
+
+/* Card border frame */
+.card-frame{width:100%;background:#1a1a2e;position:relative;}
+.card-border-outer{padding:6px;background:linear-gradient(135deg,#c8a840,#f0e080,#c8a840,#8a6010);}
+.card-border-outer.dark-border{background:linear-gradient(135deg,#6030a0,#c090ff,#6030a0,#3010608);}
+.card-border-outer.fusion-border{background:linear-gradient(135deg,#c85020,#ff9060,#e0a030,#ff6040);}
+.card-inner{background:#f5e8c0;padding:5px;}
+.card-inner.dark-inner{background:#1e0840;}
+.card-inner.fusion-inner{background:#2a0820;}
+
+/* Card name bar */
+.card-name-bar{background:linear-gradient(90deg,#c8a840,#f5e080,#c8a840);padding:4px 8px;display:flex;justify-content:space-between;align-items:center;border-radius:3px 3px 0 0;}
+.card-name-bar.dark-bar{background:linear-gradient(90deg,#5020a0,#b070ff,#5020a0);}
+.card-name-bar.fusion-bar{background:linear-gradient(90deg,#a03010,#ff7040,#d08020);}
+.card-name{font-family:'Playfair Display',serif;font-size:.82rem;font-weight:700;color:#1a0800;letter-spacing:.03em;}
+.card-name.light-name{color:#1a0800;}
+.card-name.dark-name{color:#f0e0ff;}
+.card-name.fusion-name{color:#fff0e0;}
+.card-attr{font-size:.75rem;font-weight:700;}
+
+/* Art frame */
+.card-art-frame{margin:5px;border:3px solid #c8a840;position:relative;overflow:hidden;border-radius:4px;aspect-ratio:1.05;}
+.card-art-frame.dark-art-frame{border-color:#8040d0;}
+.card-art-frame.fusion-art-frame{border-color:#d06030;}
+.card-art{width:100%;height:100%;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;}
+
+/* Light Dragon art - SVG based */
+.art-light{background:radial-gradient(ellipse at 50% 40%,#fff9c4 0%,#ffd54f 40%,#ff8f00 80%,#4a148c 100%);}
+.art-dark{background:radial-gradient(ellipse at 50% 60%,#1a0040 0%,#4a0080 40%,#7c00c8 70%,#0d0020 100%);}
+.art-fusion{background:radial-gradient(ellipse at 50% 50%,#ff6090 0%,#c020a0 35%,#6000d0 65%,#ff4000 100%);}
+
+/* Type bar */
+.card-type-bar{margin:3px 5px;background:linear-gradient(90deg,#d4a820,#f0d060,#d4a820);padding:2px 6px;border-radius:2px;font-size:.65rem;font-weight:700;color:#1a0800;text-align:center;}
+.card-type-bar.dark-type{background:linear-gradient(90deg,#5020a0,#9060e0,#5020a0);color:#f0e0ff;}
+.card-type-bar.fusion-type{background:linear-gradient(90deg,#a03010,#e06020,#a03010);color:#fff0e0;}
+
+/* Stats */
+.card-desc{margin:4px 6px;font-size:.6rem;line-height:1.4;color:#2a1a00;font-family:serif;min-height:48px;}
+.card-desc.dark-desc{color:#d0c0f0;}
+.card-desc.fusion-desc{color:#f0d0c0;}
+.card-stats{display:flex;justify-content:flex-end;gap:8px;padding:4px 8px 6px;border-top:1px solid #c8a84060;}
+.card-stats.dark-stats{border-color:#8040d060;}
+.card-stats.fusion-stats{border-color:#d0603060;}
+.stat{font-size:.68rem;font-weight:700;color:#3a2000;}
+.stat.dk{color:#c0a0ff;}
+.stat.fu{color:#ffa080;}
+.stat span{color:#8a6000;}
+.stat.dk span{color:#8060c0;}
+.stat.fu span{color:#c06020;}
+
+/* Stars row */
+.card-stars{padding:2px 6px;text-align:right;font-size:.7rem;letter-spacing:1px;}
+
+/* Level stars */
+.star-gold{color:#f0c000;}
+.star-dark{color:#c080ff;}
+
+/* Fusion animation section */
+.ygo-fusion-section{text-align:center;margin-top:1rem;}
+.fusion-btn{background:linear-gradient(135deg,#c85020,#ff9060,#e0a030);color:white;border:none;border-radius:50px;padding:.9rem 2.5rem;font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;cursor:pointer;box-shadow:0 0 30px rgba(255,120,40,.5);transition:all .3s;letter-spacing:.05em;text-shadow:0 1px 4px rgba(0,0,0,.4);}
+.fusion-btn:hover{transform:scale(1.07) translateY(-3px);box-shadow:0 0 50px rgba(255,120,40,.8);}
+
+/* Fusion VFX overlay */
+#fusion-overlay{display:none;position:fixed;inset:0;z-index:800;pointer-events:none;overflow:hidden;}
+#fusion-overlay.active{display:block;}
+.fusion-flash{position:absolute;inset:0;background:white;animation:flashIn .15s ease forwards;}
+@keyframes flashIn{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
+.fusion-spiral{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;}
+.spiral-ring{border-radius:50%;border:4px solid transparent;position:absolute;animation:spiralSpin linear infinite;}
+@keyframes spiralSpin{to{transform:rotate(360deg)}}
+.fusion-text{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-family:'Playfair Display',serif;font-size:clamp(1.5rem,5vw,3rem);color:white;text-shadow:0 0 30px #ff8040,0 0 60px #c020a0;font-weight:700;text-align:center;animation:fusionTextPop .5s cubic-bezier(.34,1.56,.64,1) both;letter-spacing:.05em;}
+@keyframes fusionTextPop{from{opacity:0;transform:translate(-50%,-50%) scale(.3)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+
+/* Holographic shimmer on fusion card */
+.holo-shimmer{position:absolute;inset:0;background:linear-gradient(135deg,transparent 30%,rgba(255,255,255,.15) 50%,transparent 70%);background-size:200% 200%;animation:holoShift 3s linear infinite;pointer-events:none;border-radius:12px;}
+@keyframes holoShift{0%{background-position:0% 0%}100%{background-position:200% 200%}}
+
+/* Responsive */
+@media(max-width:600px){
+  .ygo-card{width:160px;}
+  .card-name{font-size:.7rem;}
+  .ygo-plus,.ygo-arrow{font-size:1.6rem;}
+}
+@media(max-width:420px){
+  .ygo-arena{gap:.8rem;}
+  .ygo-card{width:130px;}
+}
+</style>
+
+<div id="page-yugioh" class="page">
+  <div class="ygo-title">⚡ Fusión de Almas ⚡</div>
+  <div class="ygo-subtitle">Lalo × Priscila — Una unión legendaria</div>
+
+  <div class="ygo-arena">
+
+    <!-- LALO CARD -->
+    <div class="ygo-card light-card" id="card-lalo">
+      <div class="card-frame">
+        <div class="card-border-outer">
+          <div class="card-inner">
+            <div class="card-name-bar">
+              <span class="card-name light-name">Lalo</span>
+              <span class="card-attr">☀️</span>
+            </div>
+            <div class="card-stars"><span class="star-gold">★★★</span></div>
+            <div class="card-art-frame">
+              <div class="card-art art-light">
+                <svg viewBox="0 0 120 120" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Glow aura -->
+                  <radialGradient id="glowL" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#ffffff" stop-opacity=".9"/>
+                    <stop offset="100%" stop-color="#ffa000" stop-opacity="0"/>
+                  </radialGradient>
+                  <circle cx="60" cy="60" r="55" fill="url(#glowL)" opacity=".5"/>
+                  <!-- Dragon body -->
+                  <ellipse cx="60" cy="72" rx="22" ry="28" fill="#ff8f00" stroke="#ffd54f" stroke-width="2"/>
+                  <!-- Dragon neck -->
+                  <ellipse cx="60" cy="46" rx="12" ry="18" fill="#ffb300" stroke="#ffd54f" stroke-width="1.5"/>
+                  <!-- Dragon head -->
+                  <ellipse cx="60" cy="30" rx="16" ry="14" fill="#ffc107" stroke="#ffd54f" stroke-width="2"/>
+                  <!-- Snout -->
+                  <ellipse cx="60" cy="38" rx="8" ry="5" fill="#ffca28"/>
+                  <!-- Eyes -->
+                  <circle cx="53" cy="26" r="4" fill="white"/>
+                  <circle cx="67" cy="26" r="4" fill="white"/>
+                  <circle cx="54" cy="27" r="2.5" fill="#1a0000"/>
+                  <circle cx="68" cy="27" r="2.5" fill="#1a0000"/>
+                  <!-- Eye glow -->
+                  <circle cx="53" cy="26" r="1.5" fill="#ff0" opacity=".9"/>
+                  <circle cx="67" cy="26" r="1.5" fill="#ff0" opacity=".9"/>
+                  <!-- Horns -->
+                  <polygon points="50,16 45,6 54,18" fill="#ffd54f" stroke="#ff8f00" stroke-width="1"/>
+                  <polygon points="70,16 75,6 66,18" fill="#ffd54f" stroke="#ff8f00" stroke-width="1"/>
+                  <!-- Wings -->
+                  <polygon points="38,60 10,30 35,75" fill="#ff6f00" stroke="#ffd54f" stroke-width="1.5" opacity=".9"/>
+                  <polygon points="82,60 110,30 85,75" fill="#ff6f00" stroke="#ffd54f" stroke-width="1.5" opacity=".9"/>
+                  <!-- Wing veins -->
+                  <line x1="38" y1="60" x2="18" y2="38" stroke="#ffd54f" stroke-width="1" opacity=".6"/>
+                  <line x1="82" y1="60" x2="102" y2="38" stroke="#ffd54f" stroke-width="1" opacity=".6"/>
+                  <!-- Tail -->
+                  <path d="M50,98 Q40,110 55,115 Q65,118 60,108" fill="#ff8f00" stroke="#ffd54f" stroke-width="1.5"/>
+                  <!-- Chest scale glow -->
+                  <ellipse cx="60" cy="70" rx="10" ry="8" fill="#ffe082" opacity=".7"/>
+                  <!-- Light orb in hand -->
+                  <circle cx="60" cy="88" r="7" fill="white" opacity=".9"/>
+                  <circle cx="60" cy="88" r="5" fill="#fff9c4"/>
+                  <circle cx="60" cy="88" r="10" fill="none" stroke="#ffd54f" stroke-width="1" opacity=".6"/>
+                </svg>
+              </div>
+            </div>
+            <div class="card-type-bar">[Dragón / Efecto]</div>
+            <div class="card-desc">
+              Esta carta solo puede ser invocada de manera especial sí "Priscila" está en el campo. Su sola presencia activa el estado "Felicidad Constante"
+            </div>
+            <div class="card-stats">
+              <div class="stat">ATK <span>3300</span></div>
+              <div class="stat">DEF <span>0</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ygo-plus">+</div>
+
+    <!-- PRISCILA CARD -->
+    <div class="ygo-card dark-card" id="card-priscila">
+      <div class="card-frame">
+        <div class="card-border-outer dark-border">
+          <div class="card-inner dark-inner">
+            <div class="card-name-bar dark-bar">
+              <span class="card-name dark-name">Priscila</span>
+              <span class="card-attr">🌿</span>
+            </div>
+            <div class="card-stars"><span class="star-dark">★★</span></div>
+            <div class="card-art-frame dark-art-frame">
+              <div class="card-art" style="background:radial-gradient(ellipse at 50% 40%,#1a2e1a 0%,#0d200d 50%,#1a0a2e 100%);">
+                <svg viewBox="0 0 120 120" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <radialGradient id="glowP" cx="50%" cy="45%" r="55%">
+                      <stop offset="0%" stop-color="#a0ff80" stop-opacity=".25"/>
+                      <stop offset="100%" stop-color="#200840" stop-opacity="0"/>
+                    </radialGradient>
+                    <radialGradient id="skinP" cx="50%" cy="40%" r="60%">
+                      <stop offset="0%" stop-color="#ffe0cc"/>
+                      <stop offset="100%" stop-color="#f5c0a0"/>
+                    </radialGradient>
+                  </defs>
+
+                  <!-- Soft bg glow -->
+                  <circle cx="60" cy="60" r="56" fill="url(#glowP)"/>
+
+                  <!-- Sparkle stars scattered -->
+                  <circle cx="15" cy="20" r="1.2" fill="#a0ffb0" opacity=".7"/>
+                  <circle cx="105" cy="15" r="1" fill="#c0ffb0" opacity=".8"/>
+                  <circle cx="110" cy="55" r="1.4" fill="#80ffaa" opacity=".6"/>
+                  <circle cx="10" cy="80" r="1" fill="#a0ffb0" opacity=".7"/>
+                  <circle cx="100" cy="100" r="1.3" fill="#c0ffb0" opacity=".6"/>
+                  <text x="18" y="28" font-size="5" fill="#a0ffb0" opacity=".8">✦</text>
+                  <text x="98" y="35" font-size="4" fill="#c0ff90" opacity=".7">✦</text>
+                  <text x="8"  y="55" font-size="4" fill="#80ffaa" opacity=".6">✦</text>
+
+                  <!-- Vines from bottom — cute rounded, not spiky -->
+                  <path d="M0,120 Q12,95 20,82 Q28,70 26,58" fill="none" stroke="#2d6e2d" stroke-width="3.5" stroke-linecap="round"/>
+                  <path d="M0,120 Q12,95 20,82 Q28,70 26,58" fill="none" stroke="#5cb85c" stroke-width="1.5" stroke-linecap="round" opacity=".7"/>
+                  <path d="M120,120 Q108,95 100,82 Q92,70 94,58" fill="none" stroke="#2d6e2d" stroke-width="3.5" stroke-linecap="round"/>
+                  <path d="M120,120 Q108,95 100,82 Q92,70 94,58" fill="none" stroke="#5cb85c" stroke-width="1.5" stroke-linecap="round" opacity=".7"/>
+                  <!-- Side leaf sprouts -->
+                  <ellipse cx="22" cy="74" rx="8" ry="5" fill="#4caf50" stroke="#2d6e2d" stroke-width="1" transform="rotate(-30 22 74)" opacity=".9"/>
+                  <ellipse cx="98" cy="74" rx="8" ry="5" fill="#4caf50" stroke="#2d6e2d" stroke-width="1" transform="rotate(30 98 74)" opacity=".9"/>
+                  <ellipse cx="28" cy="62" rx="6" ry="3.5" fill="#66bb6a" stroke="#2d6e2d" stroke-width="1" transform="rotate(-20 28 62)" opacity=".8"/>
+                  <ellipse cx="92" cy="62" rx="6" ry="3.5" fill="#66bb6a" stroke="#2d6e2d" stroke-width="1" transform="rotate(20 92 62)" opacity=".8"/>
+
+                  <!-- Nurse dress body — white with dark trim -->
+                  <path d="M34,118 Q30,92 38,78 Q46,68 60,66 Q74,68 82,78 Q90,92 86,118 Z" fill="#eaf7ea" stroke="#4caf50" stroke-width="1.5"/>
+                  <!-- Dress center line -->
+                  <line x1="60" y1="68" x2="60" y2="118" stroke="#c8e6c9" stroke-width="1.5" opacity=".6"/>
+                  <!-- Nurse cross on chest — cute pink -->
+                  <rect x="56" y="80" width="8" height="3" rx="1.5" fill="#e91e8c"/>
+                  <rect x="58.5" y="77.5" width="3" height="8" rx="1.5" fill="#e91e8c"/>
+
+                  <!-- Dark collar/cape -->
+                  <path d="M44,72 Q42,62 48,58 Q54,54 60,53 Q66,54 72,58 Q78,62 76,72 Q68,68 60,68 Q52,68 44,72Z" fill="#1a2e1a" stroke="#4caf50" stroke-width="1" opacity=".9"/>
+
+                  <!-- Neck -->
+                  <rect x="56" y="50" width="8" height="10" rx="4" fill="url(#skinP)"/>
+
+                  <!-- Head -->
+                  <ellipse cx="60" cy="37" rx="17" ry="16" fill="url(#skinP)" stroke="#f5c0a0" stroke-width="1.5"/>
+
+                  <!-- Nurse cap — white with dark leaf pin -->
+                  <path d="M43,30 Q44,18 60,16 Q76,18 77,30 Q68,26 60,26 Q52,26 43,30Z" fill="white" stroke="#c8e6c9" stroke-width="1.2"/>
+                  <!-- Cap cross -->
+                  <rect x="57" y="18" width="6" height="2.5" rx="1" fill="#e91e8c"/>
+                  <rect x="59" y="16.5" width="2.5" height="5.5" rx="1" fill="#e91e8c"/>
+                  <!-- Leaf hair pin -->
+                  <ellipse cx="44" cy="32" rx="5" ry="3" fill="#4caf50" stroke="#2d6e2d" stroke-width="1" transform="rotate(-30 44 32)"/>
+
+                  <!-- Hair — dark with green shimmer, cute bob -->
+                  <path d="M43,38 Q38,52 42,68 Q44,74 46,78" fill="none" stroke="#1a2e1a" stroke-width="7" stroke-linecap="round"/>
+                  <path d="M43,38 Q38,52 42,68 Q44,74 46,78" fill="none" stroke="#2d6e2d" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+                  <path d="M77,38 Q82,52 78,68 Q76,74 74,78" fill="none" stroke="#1a2e1a" stroke-width="7" stroke-linecap="round"/>
+                  <path d="M77,38 Q82,52 78,68 Q76,74 74,78" fill="none" stroke="#2d6e2d" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+                  <!-- Hair top dark bob -->
+                  <path d="M43,31 Q44,16 60,14 Q76,16 77,31 Q70,27 60,27 Q50,27 43,31Z" fill="#1a2e1a" stroke="#2d6e2d" stroke-width="1"/>
+
+                  <!-- Cute eyes — big sparkly -->
+                  <ellipse cx="52" cy="36" rx="5.5" ry="6" fill="#0d1a0d"/>
+                  <ellipse cx="68" cy="36" rx="5.5" ry="6" fill="#0d1a0d"/>
+                  <!-- Iris green glow -->
+                  <ellipse cx="52" cy="36" rx="3.5" ry="4" fill="#00c853"/>
+                  <ellipse cx="68" cy="36" rx="3.5" ry="4" fill="#00c853"/>
+                  <!-- Pupil -->
+                  <ellipse cx="52" cy="37" rx="2" ry="2.5" fill="#0a1a0a"/>
+                  <ellipse cx="68" cy="37" rx="2" ry="2.5" fill="#0a1a0a"/>
+                  <!-- Eye sparkle -->
+                  <circle cx="53.5" cy="34.5" r="1.5" fill="white" opacity=".95"/>
+                  <circle cx="69.5" cy="34.5" r="1.5" fill="white" opacity=".95"/>
+                  <circle cx="51" cy="37.5" r=".7" fill="white" opacity=".6"/>
+                  <circle cx="67" cy="37.5" r=".7" fill="white" opacity=".6"/>
+                  <!-- Cute eyelashes top -->
+                  <path d="M47,31 Q48,30 49,31" fill="none" stroke="#1a2e1a" stroke-width="1.2" stroke-linecap="round"/>
+                  <path d="M54,30 Q55.5,29 57,30" fill="none" stroke="#1a2e1a" stroke-width="1.2" stroke-linecap="round"/>
+                  <path d="M63,30 Q64.5,29 66,30" fill="none" stroke="#1a2e1a" stroke-width="1.2" stroke-linecap="round"/>
+                  <path d="M70,31 Q71,30 73,31" fill="none" stroke="#1a2e1a" stroke-width="1.2" stroke-linecap="round"/>
+
+                  <!-- Small rosy cheeks -->
+                  <ellipse cx="46" cy="41" rx="4.5" ry="2.5" fill="#ffb3c6" opacity=".45"/>
+                  <ellipse cx="74" cy="41" rx="4.5" ry="2.5" fill="#ffb3c6" opacity=".45"/>
+
+                  <!-- Tiny cute nose + smile -->
+                  <ellipse cx="60" cy="44" rx="2" ry="1.2" fill="#f5a080" opacity=".6"/>
+                  <path d="M56,47 Q60,50 64,47" fill="none" stroke="#e87060" stroke-width="1.2" stroke-linecap="round"/>
+
+                  <!-- Syringe / healing staff in hand -->
+                  <line x1="80" y1="115" x2="74" y2="75" stroke="#1a2e1a" stroke-width="4" stroke-linecap="round"/>
+                  <line x1="80" y1="115" x2="74" y2="75" stroke="#4caf50" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+                  <!-- Syringe body -->
+                  <rect x="71" y="60" width="8" height="16" rx="3" fill="white" stroke="#4caf50" stroke-width="1.2"/>
+                  <!-- Syringe liquid — pink healing potion -->
+                  <rect x="72.5" y="66" width="5" height="8" rx="2" fill="#ff80ab" opacity=".8"/>
+                  <!-- Syringe needle -->
+                  <line x1="75" y1="60" x2="75" y2="54" stroke="#aaa" stroke-width="1.5" stroke-linecap="round"/>
+                  <!-- Syringe cross mark -->
+                  <rect x="73" y="63" width="4" height="1.2" rx=".6" fill="#e91e8c" opacity=".8"/>
+                  <!-- Small flower blooming from staff top -->
+                  <circle cx="75" cy="52" r="4" fill="#e91e8c" opacity=".5"/>
+                  <circle cx="75" cy="52" r="2.5" fill="#ff80ab"/>
+                  <circle cx="75" cy="52" r="1" fill="white"/>
+
+                  <!-- Cute small flowers at feet -->
+                  <circle cx="42" cy="112" r="4" fill="#e91e8c" opacity=".7"/>
+                  <circle cx="42" cy="112" r="2" fill="#ffb3c6"/>
+                  <line x1="42" y1="116" x2="42" y2="122" stroke="#4caf50" stroke-width="1.5"/>
+                  <circle cx="55" cy="116" r="3.5" fill="#ff80ab" opacity=".7"/>
+                  <circle cx="55" cy="116" r="1.8" fill="white"/>
+                  <line x1="55" y1="120" x2="55" y2="124" stroke="#4caf50" stroke-width="1.2"/>
+                </svg>
+              </div>
+            </div>
+            <div class="card-type-bar dark-type">[Planta / Efecto]</div>
+            <div class="card-desc dark-desc">
+              Esta carta representa un vínculo inquebrantable nacido el 10 de enero. Puede ser invocada de manera especial sí ambos jugadores estan escuchando Deftones o compartiendo galleta.
+            </div>
+            <div class="card-stats dark-stats">
+              <div class="stat dk">ATK <span>2200</span></div>
+              <div class="stat dk">DEF <span>0</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ygo-arrow">⟹</div>
+
+    <!-- FUSION CARD -->
+    <div class="ygo-card fusion-card" id="card-fusion" style="opacity:0;transform:scale(.8);transition:opacity .5s,transform .5s;">
+      <div class="holo-shimmer"></div>
+      <div class="card-frame">
+        <div class="card-border-outer fusion-border">
+          <div class="card-inner fusion-inner">
+            <div class="card-name-bar fusion-bar">
+              <span class="card-name fusion-name">Lalo & Priscila, Unión Eterna</span>
+              <span class="card-attr">⚡</span>
+            </div>
+            <div class="card-stars"><span class="star-gold">★★★★★★★★★★★★</span></div>
+            <div class="card-art-frame fusion-art-frame">
+              <div class="card-art art-fusion">
+                <svg viewBox="0 0 120 120" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <radialGradient id="glowF" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#ffffff" stop-opacity=".9"/>
+                      <stop offset="50%" stop-color="#ff60a0" stop-opacity=".6"/>
+                      <stop offset="100%" stop-color="#4000a0" stop-opacity="0"/>
+                    </radialGradient>
+                  </defs>
+                  <circle cx="60" cy="60" r="58" fill="url(#glowF)"/>
+                  <!-- Energy rings -->
+                  <circle cx="60" cy="60" r="50" fill="none" stroke="#ff60a0" stroke-width="1.5" opacity=".4"/>
+                  <circle cx="60" cy="60" r="42" fill="none" stroke="#c040ff" stroke-width="1" opacity=".5"/>
+                  <!-- Dragon wings (his) -->
+                  <polygon points="20,65 2,25 38,72" fill="#ff8f00" stroke="#ffd54f" stroke-width="1.5" opacity=".9"/>
+                  <!-- Fairy wings (hers) -->
+                  <path d="M100,65 Q118,25 96,22 Q76,32 82,72" fill="#7c00c8" stroke="#c090ff" stroke-width="1.5" opacity=".9"/>
+                  <!-- Combined body -->
+                  <ellipse cx="60" cy="75" rx="18" ry="22" fill="#8020c0" stroke="#c090ff" stroke-width="1.5"/>
+                  <!-- Torso glow -->
+                  <ellipse cx="60" cy="72" rx="10" ry="8" fill="#ff60a0" opacity=".6"/>
+                  <!-- Neck -->
+                  <ellipse cx="60" cy="52" rx="10" ry="12" fill="#a030d0" stroke="#e080ff" stroke-width="1.5"/>
+                  <!-- Combined head -->
+                  <ellipse cx="60" cy="36" rx="17" ry="16" fill="#c080f0" stroke="#f0c0ff" stroke-width="2"/>
+                  <!-- Dragon horns -->
+                  <polygon points="46,22 40,10 50,24" fill="#ffd54f" stroke="#ff8f00" stroke-width="1"/>
+                  <polygon points="74,22 80,10 70,24" fill="#ffd54f" stroke="#ff8f00" stroke-width="1"/>
+                  <!-- Crown -->
+                  <polygon points="52,20 56,12 60,18 64,12 68,20" fill="#c090ff" stroke="#fff" stroke-width="1"/>
+                  <!-- Eyes — one gold one purple -->
+                  <ellipse cx="52" cy="33" rx="4.5" ry="5" fill="#1a0020"/>
+                  <ellipse cx="68" cy="33" rx="4.5" ry="5" fill="#1a0020"/>
+                  <circle cx="52" cy="32" r="2.5" fill="#ffd54f"/>
+                  <circle cx="68" cy="32" r="2.5" fill="#c040ff"/>
+                  <circle cx="53" cy="31" r="1.2" fill="white" opacity=".9"/>
+                  <circle cx="69" cy="31" r="1.2" fill="white" opacity=".9"/>
+                  <!-- Energy orb between hands -->
+                  <circle cx="60" cy="96" r="10" fill="none" stroke="#ffd54f" stroke-width="1.5" opacity=".7"/>
+                  <circle cx="60" cy="96" r="7" fill="none" stroke="#c040ff" stroke-width="1" opacity=".8"/>
+                  <circle cx="60" cy="96" r="4" fill="white" opacity=".9"/>
+                  <!-- Light rays -->
+                  <line x1="60" y1="6" x2="60" y2="14" stroke="#ffe082" stroke-width="2" opacity=".7"/>
+                  <line x1="105" y1="15" x2="99" y2="21" stroke="#ffe082" stroke-width="2" opacity=".5"/>
+                  <line x1="15" y1="15" x2="21" y2="21" stroke="#c090ff" stroke-width="2" opacity=".5"/>
+                </svg>
+              </div>
+            </div>
+            <div class="card-type-bar fusion-type">[Dragón / Planta / Fusión / Efecto]</div>
+            <div class="card-desc fusion-desc">
+              "Lalo" + "Priscila". No puede ser destruido. Dos almas que se encontraron en enero para no soltarse nunca más. El refugio perfecto hecho amor.
+            </div>
+            <div class="card-stats fusion-stats">
+              <div class="stat fu">ATK <span>4500</span></div>
+              <div class="stat fu">DEF <span>4000</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end ygo-arena -->
+
+  <div class="ygo-fusion-section">
+    <button class="fusion-btn" id="fusion-btn" onclick="activateFusion()">⚡ ¡ACTIVAR FUSIÓN! ⚡</button>
+    <p style="color:#8060a0;font-size:.78rem;margin-top:1rem;letter-spacing:.08em;">FUSION SUMMON — Toca la carta resultante para ver sus detalles</p>
+  </div>
+</div>
+
+<!-- FUSION OVERLAY -->
+<div id="fusion-overlay">
+  <div class="fusion-spiral">
+    <div class="spiral-ring" style="width:80px;height:80px;border-top-color:#ffd54f;border-right-color:transparent;border-bottom-color:transparent;border-left-color:transparent;animation-duration:.6s;"></div>
+    <div class="spiral-ring" style="width:130px;height:130px;border-top-color:transparent;border-right-color:#c040ff;border-bottom-color:transparent;border-left-color:transparent;animation-duration:.9s;"></div>
+    <div class="spiral-ring" style="width:190px;height:190px;border-top-color:#ff6090;border-right-color:transparent;border-bottom-color:#ff6090;border-left-color:transparent;animation-duration:1.2s;"></div>
+    <div class="spiral-ring" style="width:260px;height:260px;border-top-color:transparent;border-right-color:#ffd54f;border-bottom-color:transparent;border-left-color:#c040ff;animation-duration:1.6s;"></div>
+    <div class="fusion-text" id="fusion-text"></div>
+  </div>
+</div>
+
+<script>
+function activateFusion(){
+  const btn=document.getElementById('fusion-btn');
+  const overlay=document.getElementById('fusion-overlay');
+  const fusionCard=document.getElementById('card-fusion');
+  const laloCard=document.getElementById('card-lalo');
+  const priscilaCard=document.getElementById('card-priscila');
+  const txt=document.getElementById('fusion-text');
+
+  btn.disabled=true;
+  btn.textContent='⚡ Fusionando…';
+
+  // Phase 1 — cards shake
+  laloCard.style.animation='fusionShake .3s ease infinite';
+  priscilaCard.style.animation='fusionShake .3s ease infinite .15s';
+
+  setTimeout(()=>{
+    // Phase 2 — overlay appears
+    overlay.classList.add('active');
+    txt.style.animation='none'; txt.textContent='';
+
+    setTimeout(()=>{
+      // Flash
+      const flash=document.createElement('div');
+      flash.className='fusion-flash';
+      overlay.appendChild(flash);
+      setTimeout(()=>flash.remove(),300);
+    },200);
+
+    setTimeout(()=>{
+      txt.textContent='⚡ FUSION SUMMON ⚡';
+      txt.style.animation='fusionTextPop .5s cubic-bezier(.34,1.56,.64,1) both';
+    },400);
+
+    setTimeout(()=>{
+      txt.textContent='Lalo & Priscila\nUnión Eterna';
+      txt.style.whiteSpace='pre-line';
+      txt.style.lineHeight='1.3';
+    },1200);
+
+  },500);
+
+  setTimeout(()=>{
+    overlay.classList.remove('active');
+    laloCard.style.animation='';
+    priscilaCard.style.animation='';
+    // Cards dim
+    laloCard.style.opacity='.4';
+    laloCard.style.filter='grayscale(60%)';
+    priscilaCard.style.opacity='.4';
+    priscilaCard.style.filter='grayscale(60%)';
+    // Fusion card appears
+    fusionCard.style.opacity='1';
+    fusionCard.style.transform='scale(1)';
+    fusionCard.style.boxShadow='0 0 80px rgba(255,100,120,.9),0 0 140px rgba(255,180,100,.4)';
+    btn.textContent='✨ ¡Fusión completada!';
+    btn.style.background='linear-gradient(135deg,#2a0a4a,#5020a0)';
+    btn.style.cursor='default';
+    launchCelebration();
+  },3000);
+}
+
+// inject shake keyframe
+const ygoStyle=document.createElement('style');
+ygoStyle.textContent=`@keyframes fusionShake{0%,100%{transform:translateX(0) rotate(0deg)}25%{transform:translateX(-5px) rotate(-2deg)}75%{transform:translateX(5px) rotate(2deg)}}`;
+document.head.appendChild(ygoStyle);
+</script>
+
+<!-- ══════════════════════════════════════
+     PAGE: STAR ATLAS
+══════════════════════════════════════ -->
+<style>
+#page-stars{background:#000;min-height:calc(100vh - 62px);}
+.stars-hero{text-align:center;padding:2.5rem 1rem 1rem;background:linear-gradient(180deg,#0a0a1e 0%,#000 100%);}
+.stars-hero h1{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,5vw,3rem);color:#e8d5ff;text-shadow:0 0 20px #a080ff88;}
+.stars-hero p{color:#9080b0;font-size:.9rem;margin-top:.4rem;letter-spacing:.05em;}
+
+/* Date selector pills */
+.star-dates{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;padding:1.2rem 1rem 0;}
+.star-date-btn{background:rgba(255,255,255,.05);border:1.5px solid rgba(255,255,255,.15);border-radius:50px;padding:.45rem 1rem;font-family:'Quicksand',sans-serif;font-size:.78rem;font-weight:600;color:#c0a8e8;cursor:pointer;transition:all .3s;white-space:nowrap;}
+.star-date-btn:hover{background:rgba(160,100,255,.2);border-color:#a060ff;}
+.star-date-btn.active{background:linear-gradient(135deg,#4a1080,#8030d0);color:white;border-color:#c080ff;box-shadow:0 0 16px rgba(160,80,255,.5);}
+
+/* Sky canvas wrapper */
+.sky-wrap{position:relative;max-width:700px;margin:1.2rem auto 0;padding:0 1rem;}
+#star-canvas{width:100%;border-radius:1.5rem;border:1.5px solid rgba(255,255,255,.1);box-shadow:0 0 40px rgba(80,40,160,.4);display:block;cursor:crosshair;}
+
+/* Tooltip for constellation hover */
+#star-tooltip{position:absolute;background:rgba(20,5,40,.92);border:1px solid #a060ff;border-radius:12px;padding:.5rem .9rem;font-family:'Quicksand',sans-serif;font-size:.78rem;color:#e0d0ff;pointer-events:none;display:none;white-space:nowrap;backdrop-filter:blur(4px);z-index:10;}
+
+/* Romantic message card */
+.star-message{max-width:680px;margin:1.5rem auto 0;padding:0 1rem 4rem;}
+.star-msg-card{background:linear-gradient(135deg,rgba(60,20,100,.8),rgba(20,5,40,.9));border:1.5px solid rgba(160,80,255,.3);border-radius:1.5rem;padding:1.8rem 2rem;text-align:center;backdrop-filter:blur(8px);}
+.star-msg-date{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:#a060ff;margin-bottom:.6rem;font-weight:700;}
+.star-msg-title{font-family:'Playfair Display',serif;font-size:1.3rem;color:#f0e0ff;margin-bottom:.8rem;}
+.star-msg-text{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(.9rem,2vw,1.05rem);color:#d0c0f0;line-height:1.9;}
+.star-msg-emoji{font-size:2rem;margin-top:.8rem;display:block;}
+
+/* Constellation label on canvas */
+.const-label{position:absolute;font-family:'Quicksand',sans-serif;font-size:.6rem;color:rgba(200,180,255,.7);pointer-events:none;letter-spacing:.08em;}
+</style>
+
+<div id="page-stars" class="page">
+  <div class="stars-hero">
+    <div style="font-size:2.2rem;margin-bottom:.5rem;">🌌</div>
+    <h1>El cielo de nuestra historia</h1>
+    <p>Las estrellas que brillaron en nuestros momentos más especiales</p>
+  </div>
+
+  <div class="star-dates" id="star-dates"></div>
+
+  <div class="sky-wrap">
+    <canvas id="star-canvas" width="680" height="480"></canvas>
+    <div id="star-tooltip"></div>
+  </div>
+
+  <div class="star-message">
+    <div class="star-msg-card" id="star-msg-card">
+      <div class="star-msg-date" id="msg-date"></div>
+      <div class="star-msg-title" id="msg-title"></div>
+      <div class="star-msg-text" id="msg-text"></div>
+      <span class="star-msg-emoji" id="msg-emoji"></span>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ══ STAR ATLAS ══ */
+const starDates=[
+  {
+    label:'25 Nov 2025', sublabel:'El café que lo cambió todo',
+    emoji:'☕💫',
+    title:'La noche que empezó todo',
+    message:'Esa noche de noviembre, las estrellas ya sabían lo que tú y yo aún no. Orión brillaba sobre nosotros como un guardián silencioso de ese primer "sí quiero tomar un café contigo". El universo conspiró.',
+    // season: late autumn northern sky
+    seed: 1125,
+    constellations:[
+      {name:'Orión',stars:[[120,200],[155,175],[190,200],[140,240],[170,240],[155,175],[155,140],[130,120],[180,120]],lines:[[0,1],[1,2],[2,4],[4,3],[3,0],[1,5],[5,6],[6,7],[6,8]],color:'#ffd54f'},
+      {name:'Tauro',stars:[[280,150],[310,130],[340,145],[360,120],[330,160],[300,170]],lines:[[0,1],[1,2],[2,3],[2,4],[4,5],[5,0]],color:'#ffab40'},
+      {name:'Pléyades',stars:[[400,110],[415,100],[425,112],[410,122],[430,105],[440,118],[420,130]],lines:[[0,1],[1,2],[2,3],[0,4],[4,5],[5,6]],color:'#80deea'},
+      {name:'Perseo',stars:[[500,80],[520,100],[545,90],[560,110],[540,130],[510,125]],lines:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,1]],color:'#ce93d8'},
+      {name:'Casiopea',stars:[[560,60],[590,40],[620,55],[610,30],[580,20]],lines:[[0,1],[1,2],[2,3],[3,4]],color:'#f48fb1'},
+    ]
+  },
+  {
+    label:'10 Ene 2026', sublabel:'Nuestra primera cita',
+    emoji:'🌹✨',
+    title:'Las estrellas de nuestra primera cita',
+    message:'El 10 de enero el cielo de invierno estaba en su máximo esplendor. Géminis y Orión brillaban juntos, como dos almas que se encuentran y ya no se separan. Esa noche supe que quería verte siempre.',
+    seed: 110,
+    constellations:[
+      {name:'Orión',stars:[[100,220],[135,195],[170,220],[120,260],[155,260],[135,195],[135,155],[110,135],[160,135]],lines:[[0,1],[1,2],[2,4],[4,3],[3,0],[1,5],[5,6],[6,7],[6,8]],color:'#ffd54f'},
+      {name:'Géminis',stars:[[320,120],[350,100],[380,115],[355,150],[385,145],[360,180],[330,185]],lines:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,0]],color:'#80cbc4'},
+      {name:'Auriga',stars:[[450,90],[480,70],[510,85],[520,115],[490,130],[460,120]],lines:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,0]],color:'#ffcc02'},
+      {name:'Canis Mayor',stars:[[200,340],[220,310],[250,320],[240,350],[210,360]],lines:[[0,1],[1,2],[2,3],[3,4],[4,0]],color:'#ef9a9a'},
+      {name:'Lépus',stars:[[150,320],[175,305],[195,315],[185,340],[160,345]],lines:[[0,1],[1,2],[2,3],[3,4],[4,0]],color:'#a5d6a7'},
+    ]
+  },
+  {
+    label:'30 Ene 2026', sublabel:'Nuestro primer beso',
+    emoji:'💋🌙',
+    title:'La luna que vio nuestro primer beso',
+    message:'El 30 de enero, la luna de invierno era cómplice de ese instante. Géminis estaba alto, Sirio brillaba más que nunca — como si el cielo entero se iluminara en el momento exacto en que nuestros labios se encontraron.',
+    seed: 130,
+    constellations:[
+      {name:'Géminis',stars:[[260,140],[290,115],[325,130],[295,165],[330,160],[300,195],[265,200]],lines:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,0]],color:'#80cbc4'},
+      {name:'Orión',stars:[[90,250],[125,225],[160,250],[110,290],[145,290]],lines:[[0,1],[1,2],[2,4],[4,3],[3,0]],color:'#ffd54f'},
+      {name:'Sirio ★',stars:[[185,360]],lines:[],color:'#ffffff',size:5},
+      {name:'Canis Mayor',stars:[[185,360],[210,330],[240,340],[230,370],[200,380]],lines:[[0,1],[1,2],[2,3],[3,4],[4,0]],color:'#ef9a9a'},
+      {name:'Monoceros',stars:[[360,230],[395,215],[420,235],[410,260],[380,265]],lines:[[0,1],[1,2],[2,3],[3,4],[4,0]],color:'#b39ddb'},
+      {name:'Luna 🌙',stars:[[540,100]],lines:[],color:'#fffde7',size:14,isMoon:true},
+    ]
+  },
+  {
+    label:'13 Feb 2026', sublabel:'Nuestro primer beso apasionado',
+    emoji:'💋🔥',
+    title:'La noche más cálida de febrero',
+    message:'El 13 de febrero, la víspera de San Valentín, el cielo de invierno ardía con Orión y Géminis en lo alto. Esa noche algo cambió entre nosotros — fue intenso, fue nuestro, fue el inicio de algo que ninguno de los dos olvidará jamás.',
+    seed: 213,
+    constellations:[
+      {name:'Orión',stars:[[110,230],[145,205],[180,230],[130,270],[162,270],[145,205],[145,165],[118,142],[172,142]],lines:[[0,1],[1,2],[2,4],[4,3],[3,0],[1,5],[5,6],[6,7],[6,8]],color:'#ffd54f'},
+      {name:'Géminis',stars:[[300,130],[332,108],[365,122],[338,158],[370,153],[344,188],[310,194]],lines:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,0]],color:'#80cbc4'},
+      {name:'Tauro',stars:[[220,110],[252,90],[282,105],[300,80],[270,122],[242,132]],lines:[[0,1],[1,2],[2,3],[2,4],[4,5],[5,0]],color:'#ffab40'},
+      {name:'Auriga',stars:[[430,80],[462,60],[492,74],[502,106],[472,120],[442,112]],lines:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,0]],color:'#ffcc02'},
+      {name:'Canis Mayor',stars:[[195,355],[218,322],[248,334],[238,362],[206,370]],lines:[[0,1],[1,2],[2,3],[3,4],[4,0]],color:'#ef9a9a'},
+      {name:'Sirio ★',stars:[[195,355]],lines:[],color:'#ffffff',size:5},
+      {name:'Luna 🌙',stars:[[570,80]],lines:[],color:'#fffde7',size:11,isMoon:true},
+    ]
+  },
+  {
+    label:'14 Feb 2026', sublabel:'Nuestro primer San Valentín',
+    emoji:'💝💫',
+    title:'San Valentín bajo las estrellas',
+    message:'El cielo de San Valentín Régulo — brillando como una promesa. Venus era visible en el horizonte. El universo celebraba contigo y conmigo.',
+    seed: 214,
+    constellations:[
+      {name:'Leo',stars:[[300,180],[330,155],[360,165],[380,195],[360,225],[325,220],[295,210]],lines:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,0],[1,5]],color:'#ffcc02'},
+      {name:'Régulo ★',stars:[[300,180]],lines:[],color:'#ffffff',size:5},
+      {name:'Virgo',stars:[[480,200],[510,175],[540,185],[555,215],[535,240],[505,245],[475,230]],lines:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,0]],color:'#f48fb1'},
+      {name:'Hidra',stars:[[100,300],[140,285],[175,290],[210,305],[240,295],[270,305]],lines:[[0,1],[1,2],[2,3],[3,4],[4,5]],color:'#a5d6a7'},
+      {name:'Venus ♀',stars:[[600,400]],lines:[],color:'#ffe082',size:6},
+      {name:'Cáncer',stars:[[200,180],[225,165],[250,178],[240,200],[215,205]],lines:[[0,1],[1,2],[2,3],[3,4],[4,0]],color:'#ce93d8'},
+    ]
+  },
+  {
+    label:'4 Mar 2026', sublabel:'La primera noche juntos',
+    emoji:'🌙💕',
+    title:'La primera noche que amanecimos juntos',
+    message:'Esa madrugada de marzo, Leo brillaba en lo alto y las estrellas de primavera comenzaban a aparecer. Despertar a tu lado con ese cielo era como si el cosmos nos hubiera dado su bendición. Quiero ese amanecer contigo siempre.',
+    seed: 304,
+    constellations:[
+      {name:'Leo',stars:[[280,160],[310,135],[340,145],[360,175],[340,205],[305,200],[275,190]],lines:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,0],[1,5]],color:'#ffcc02'},
+      {name:'Virgo',stars:[[460,190],[490,165],[520,175],[535,205],[515,230],[485,235],[455,220]],lines:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,0]],color:'#f48fb1'},
+      {name:'Corvus',stars:[[380,330],[410,315],[430,330],[420,355],[390,355]],lines:[[0,1],[1,2],[2,3],[3,4],[4,0]],color:'#80deea'},
+      {name:'Bootes',stars:[[560,120],[585,95],[610,105],[615,135],[590,155],[565,148]],lines:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,0]],color:'#ffab40'},
+      {name:'Luna 🌙',stars:[[130,100]],lines:[],color:'#fffde7',size:12,isMoon:true},
+      {name:'Arcturus ★',stars:[[560,120]],lines:[],color:'#ffcc80',size:5},
+    ]
+  },
+  {
+    label:'29 Mar 2026', sublabel:'Enfermos pero juntos',
+    emoji:'🚑💛',
+    title:'Hasta enfermos, las estrellas nos cuidaban',
+    message:'Esa noche de marzo, Leo estaba en su cenit y las estrellas de primavera llenaban el cielo. Aunque estábamos enfermos, el universo seguía brillando para nosotros — porque lo que tenemos es más fuerte que cualquier fiebre.',
+    seed: 329,
+    constellations:[
+      {name:'Leo',stars:[[260,150],[290,125],[320,135],[340,165],[320,195],[285,190],[255,180]],lines:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,0],[1,5]],color:'#ffcc02'},
+      {name:'Virgo',stars:[[440,180],[470,155],[500,165],[515,195],[495,220],[465,225],[435,210]],lines:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,0]],color:'#f48fb1'},
+      {name:'Bootes',stars:[[570,110],[595,85],[618,97],[622,128],[597,148],[572,140]],lines:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,0]],color:'#ffab40'},
+      {name:'Coma Berenices',stars:[[350,100],[375,82],[398,95],[385,118],[360,122]],lines:[[0,1],[1,2],[2,3],[3,4],[4,0]],color:'#ce93d8'},
+      {name:'Hidra',stars:[[80,310],[118,295],[152,300],[185,315],[215,305]],lines:[[0,1],[1,2],[2,3],[3,4]],color:'#a5d6a7'},
+    ]
+  },
+  
+  {
+    label:'11 Abr 2026', sublabel:'La lluvia y el granizo que no nos importó',
+    emoji:'🌧️💕',
+    title:'El día que la tormenta no pudo con nosotros',
+    message:'El 11 de abril llovía a cántaros y caía granizo, pero nosotros nos reíamos, nos besábamos y nos abrazábamos como si el cielo fuera solo decoración. Leo brillaba oculto tras las nubes — y aun así, ese sábado fue de los más luminosos de mi vida. Contigo, hasta la tormenta es perfecta.',
+    seed: 411,
+    // Rainy cloudy sky — fewer stars, moody blue-grey, rain effect via nebula
+    constellations:[
+      {name:'Leo',stars:[[280,170],[312,143],[344,155],[364,185],[342,216],[308,210],[276,200]],lines:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,0],[1,5]],color:'#90caf9'},
+      {name:'Virgo',stars:[[460,195],[490,168],[522,180],[537,210],[516,236],[484,242],[452,226]],lines:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,0]],color:'#b39ddb'},
+      {name:'Bootes',stars:[[570,125],[595,98],[620,110],[626,142],[600,162],[574,155]],lines:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,0]],color:'#80deea'},
+      {name:'Corvus',stars:[[370,340],[400,324],[422,338],[412,362],[382,362]],lines:[[0,1],[1,2],[2,3],[3,4],[4,0]],color:'#ce93d8'},
+      {name:'Luna 🌙',stars:[[120,90]],lines:[],color:'#bbdefb',size:13,isMoon:true},
+      // Rain drops as "stars"
+      {name:'Lluvia 🌧️',stars:[[50,160],[90,200],[130,140],[200,180],[250,220],[330,130],[410,170],[480,140],[540,200],[600,160],[640,210],[160,280],[290,300],[420,260],[560,290]],lines:[],color:'#90caf9',size:1.2},
+    ]
+  },
+];
+
+let activeStarIdx=0;
+let starAnimFrame=null;
+let shootingStars=[];
+
+function initStarAtlas(){
+  // Build date buttons
+  const container=document.getElementById('star-dates');
+  container.innerHTML='';
+  starDates.forEach((d,i)=>{
+    const btn=document.createElement('button');
+    btn.className='star-date-btn'+(i===0?' active':'');
+    btn.innerHTML=`<span style="display:block;font-size:.85rem">${d.label}</span><span style="display:block;font-size:.68rem;opacity:.7">${d.sublabel}</span>`;
+    btn.onclick=()=>selectStarDate(i);
+    container.appendChild(btn);
+  });
+  selectStarDate(0);
+}
+
+function selectStarDate(idx){
+  activeStarIdx=idx;
+  document.querySelectorAll('.star-date-btn').forEach((b,i)=>b.classList.toggle('active',i===idx));
+  const d=starDates[idx];
+  // Update message
+  document.getElementById('msg-date').textContent=d.label+' — '+d.sublabel;
+  document.getElementById('msg-title').textContent=d.title;
+  document.getElementById('msg-text').textContent=d.message;
+  document.getElementById('msg-emoji').textContent=d.emoji;
+  // Draw sky
+  drawSky(idx);
+}
+
+function seededRand(seed){
+  let s=seed;
+  return function(){s=(s*9301+49297)%233280;return s/233280;};
+}
+
+function drawSky(idx){
+  if(starAnimFrame) cancelAnimationFrame(starAnimFrame);
+  const canvas=document.getElementById('star-canvas');
+  const ctx=canvas.getContext('2d');
+  const W=canvas.width, H=canvas.height;
+  const d=starDates[idx];
+  const rand=seededRand(d.seed);
+
+  // Occasionally spawn shooting star
+  shootingStars=[];
+  let frame=0;
+
+  function draw(){
+    frame++;
+    ctx.clearRect(0,0,W,H);
+
+    // Sky gradient — stormy override for rainy date
+    const isRainy = d.seed === 411;
+    const grad=ctx.createRadialGradient(W/2,H/2,0,W/2,H/2,Math.max(W,H)*.75);
+    if(isRainy){
+      grad.addColorStop(0,'#1a2a3a');
+      grad.addColorStop(.5,'#0d1a28');
+      grad.addColorStop(1,'#060e18');
+    } else {
+      grad.addColorStop(0,'#0d0830');
+      grad.addColorStop(.5,'#060418');
+      grad.addColorStop(1,'#000008');
+    }
+    ctx.fillStyle=grad;
+    ctx.fillRect(0,0,W,H);
+
+    // Storm clouds for rainy date
+    if(isRainy){
+      const cr=seededRand(d.seed+99);
+      for(let c=0;c<6;c++){
+        const cx=cr()*W, cy=cr()*H*.5;
+        const cw=120+cr()*200, ch=40+cr()*60;
+        const cg=ctx.createRadialGradient(cx,cy,0,cx,cy,cw*.7);
+        cg.addColorStop(0,'rgba(60,80,110,.55)');
+        cg.addColorStop(1,'transparent');
+        ctx.fillStyle=cg;
+        ctx.beginPath();ctx.ellipse(cx,cy,cw,ch,0,0,Math.PI*2);ctx.fill();
+      }
+      // Rain streaks
+      const rr=seededRand(d.seed+55);
+      for(let r=0;r<60;r++){
+        const rx=rr()*W, ry=(rr()*H+frame*2)%H;
+        const rl=8+rr()*14;
+        ctx.beginPath();ctx.moveTo(rx,ry);ctx.lineTo(rx-2,ry+rl);
+        ctx.strokeStyle=`rgba(150,190,230,${.15+rr()*.25})`;
+        ctx.lineWidth=.8;ctx.stroke();
+      }
+    }
+
+    // Nebula clouds
+    const nebulaR=seededRand(d.seed+7);
+    for(let n=0;n<4;n++){
+      const nx=nebulaR()*W, ny=nebulaR()*H;
+      const nr=60+nebulaR()*120;
+      const ng=ctx.createRadialGradient(nx,ny,0,nx,ny,nr);
+      const hue=200+nebulaR()*160;
+      ng.addColorStop(0,`hsla(${hue},80%,30%,.06)`);
+      ng.addColorStop(1,'transparent');
+      ctx.fillStyle=ng;
+      ctx.beginPath();ctx.ellipse(nx,ny,nr,nr*.6,nebulaR()*Math.PI,0,Math.PI*2);ctx.fill();
+    }
+
+    // Background micro stars
+    const starR=seededRand(d.seed+1);
+    for(let i=0;i<320;i++){
+      const x=starR()*W, y=starR()*H;
+      const size=starR()*1.4;
+      const twinkle=.4+.6*Math.sin(frame*.04+i);
+      ctx.beginPath();ctx.arc(x,y,size,0,Math.PI*2);
+      ctx.fillStyle=`rgba(255,255,255,${(.3+starR()*.5)*twinkle})`;
+      ctx.fill();
+    }
+
+    // Shooting star occasionally
+    if(frame%300===0 && Math.random()>.3){
+      shootingStars.push({x:Math.random()*W*.7,y:Math.random()*H*.3,vx:6+Math.random()*4,vy:3+Math.random()*2,life:40});
+    }
+    shootingStars=shootingStars.filter(s=>s.life>0);
+    shootingStars.forEach(s=>{
+      ctx.beginPath();
+      ctx.moveTo(s.x,s.y);
+      ctx.lineTo(s.x-s.vx*8,s.y-s.vy*8);
+      const sg=ctx.createLinearGradient(s.x,s.y,s.x-s.vx*8,s.y-s.vy*8);
+      sg.addColorStop(0,`rgba(255,255,255,${s.life/40})`);
+      sg.addColorStop(1,'transparent');
+      ctx.strokeStyle=sg;ctx.lineWidth=1.5;ctx.stroke();
+      s.x+=s.vx;s.y+=s.vy;s.life--;
+    });
+
+    // Draw constellations
+    d.constellations.forEach(con=>{
+      const isMoon=con.isMoon;
+      // Lines first
+      ctx.strokeStyle=con.color+'55';
+      ctx.lineWidth=1;
+      ctx.setLineDash([3,5]);
+      con.lines.forEach(([a,b])=>{
+        ctx.beginPath();
+        ctx.moveTo(con.stars[a][0],con.stars[a][1]);
+        ctx.lineTo(con.stars[b][0],con.stars[b][1]);
+        ctx.stroke();
+      });
+      ctx.setLineDash([]);
+
+      // Stars
+      con.stars.forEach(([x,y],si)=>{
+        const sz=con.size||(si===0?3.5:2.2);
+        const twinkle=.7+.3*Math.sin(frame*.05+x+y);
+
+        if(isMoon){
+          // Moon glow
+          const mg=ctx.createRadialGradient(x,y,0,x,y,sz*3);
+          mg.addColorStop(0,'rgba(255,253,215,.3)');mg.addColorStop(1,'transparent');
+          ctx.fillStyle=mg;ctx.beginPath();ctx.arc(x,y,sz*3,0,Math.PI*2);ctx.fill();
+          ctx.beginPath();ctx.arc(x,y,sz,0,Math.PI*2);
+          ctx.fillStyle='#fffde7';ctx.fill();
+        } else {
+          // Star glow
+          const glow=ctx.createRadialGradient(x,y,0,x,y,sz*4);
+          glow.addColorStop(0,con.color+'cc');glow.addColorStop(1,'transparent');
+          ctx.fillStyle=glow;ctx.beginPath();ctx.arc(x,y,sz*4,0,Math.PI*2);ctx.fill();
+          ctx.beginPath();ctx.arc(x,y,sz*twinkle,0,Math.PI*2);
+          ctx.fillStyle='white';ctx.fill();
+          // Cross sparkle on bright stars
+          if(sz>=3.5){
+            ctx.strokeStyle=`rgba(255,255,255,${.6*twinkle})`;
+            ctx.lineWidth=.8;
+            ctx.beginPath();ctx.moveTo(x-sz*3,y);ctx.lineTo(x+sz*3,y);ctx.stroke();
+            ctx.beginPath();ctx.moveTo(x,y-sz*3);ctx.lineTo(x,y+sz*3);ctx.stroke();
+          }
+        }
+      });
+
+      // Constellation label near first star
+      if(con.stars.length>0){
+        const [lx,ly]=con.stars[0];
+        ctx.font='bold 10px Quicksand,sans-serif';
+        ctx.fillStyle=con.color+'bb';
+        ctx.fillText(con.name,lx+6,ly-6);
+      }
+    });
+
+    // Subtle horizon glow
+    const hg=ctx.createLinearGradient(0,H*.8,0,H);
+    hg.addColorStop(0,'transparent');
+    hg.addColorStop(1,'rgba(80,20,120,.25)');
+    ctx.fillStyle=hg;ctx.fillRect(0,H*.8,W,H*.2);
+
+    starAnimFrame=requestAnimationFrame(draw);
+  }
+  draw();
+
+  // Tooltip on hover
+  const canvas2=document.getElementById('star-canvas');
+  canvas2.onmousemove=function(ev){
+    const rect=canvas2.getBoundingClientRect();
+    const scaleX=canvas2.width/rect.width;
+    const scaleY=canvas2.height/rect.height;
+    const mx=(ev.clientX-rect.left)*scaleX;
+    const my=(ev.clientY-rect.top)*scaleY;
+    const tip=document.getElementById('star-tooltip');
+    let found=null;
+    d.constellations.forEach(con=>{
+      con.stars.forEach(([sx,sy])=>{
+        if(Math.hypot(mx-sx,my-sy)<18) found=con.name;
+      });
+    });
+    if(found){
+      tip.textContent=found;
+      tip.style.display='block';
+      tip.style.left=(ev.clientX-rect.left+12)+'px';
+      tip.style.top=(ev.clientY-rect.top-10)+'px';
+    } else {
+      tip.style.display='none';
+    }
+  };
+  canvas2.onmouseleave=()=>document.getElementById('star-tooltip').style.display='none';
+}
+
+// Stop animation when leaving stars tab
+const _origShowPage=showPage;
+window.showPage=function(name){
+  if(name!=='stars' && starAnimFrame){cancelAnimationFrame(starAnimFrame);starAnimFrame=null;}
+  _origShowPage(name);
+  if(name==='stars') initStarAtlas();
+  if(name==='margaritas') initMargaritas();
+};
+</script>
+
+<!-- ══════════════════════════════════════
+     PAGE: MARGARITAS
+══════════════════════════════════════ -->
+<style>
+#page-margaritas{background:#fdf6e3;overflow:hidden;min-height:calc(100vh - 62px);}
+#marg-scene{position:relative;width:100%;height:calc(100vh - 62px);overflow:hidden;}
+
+/* Warm storybook sky */
+.marg-sky{position:absolute;inset:0;background:linear-gradient(180deg,#fde8c8 0%,#ffd59e 30%,#ffe4b8 55%,#fff3dc 100%);}
+
+/* Storybook sun — warm golden */
+.marg-sun{position:absolute;top:8%;left:50%;transform:translateX(-50%);width:90px;height:90px;background:radial-gradient(circle,#fffde7,#ffcc02,#ffab00);border-radius:50%;box-shadow:0 0 0 18px rgba(255,204,2,.15),0 0 0 36px rgba(255,204,2,.08),0 0 60px 20px rgba(255,171,0,.3);animation:margSunFloat 7s ease-in-out infinite;}
+@keyframes margSunFloat{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-10px)}}
+
+/* Storybook sun rays */
+.marg-sun-rays{position:absolute;top:8%;left:50%;transform:translateX(-50%);width:130px;height:130px;animation:margSunFloat 7s ease-in-out infinite;}
+.marg-ray{position:absolute;top:50%;left:50%;width:3px;border-radius:2px;background:linear-gradient(to bottom,rgba(255,204,2,.5),transparent);transform-origin:top center;}
+
+/* Fluffy storybook clouds */
+.marg-cloud{position:absolute;animation:margCloud linear infinite;}
+.marg-cloud-body{background:white;border-radius:50px;box-shadow:0 4px 12px rgba(255,180,80,.15);}
+.marg-cloud-body::before,.marg-cloud-body::after{content:'';position:absolute;background:white;border-radius:50%;}
+@keyframes margCloud{from{left:-250px}to{left:110%}}
+
+/* Rolling hills */
+.marg-hills{position:absolute;bottom:0;left:0;right:0;height:60%;}
+.marg-hill{position:absolute;bottom:0;border-radius:50% 50% 0 0;}
+
+/* Margarita flowers — storybook illustrated */
+.marg-row{position:absolute;bottom:0;left:0;right:0;height:50%;}
+.marg-flower{position:absolute;bottom:0;display:flex;flex-direction:column;align-items:center;transform-origin:bottom center;}
+.marg-stem{background:linear-gradient(to top,#3a7d44,#5cb85c);border-radius:3px;}
+.marg-leaf{position:absolute;background:#4caf50;border-radius:50% 0 50% 0;}
+.marg-center{border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,.15);}
+.marg-petal{position:absolute;border-radius:50%;transform-origin:bottom center;}
+
+/* Floating love note */
+#marg-note{position:absolute;top:18%;right:8%;z-index:10;animation:noteFloat 4s ease-in-out infinite;}
+@keyframes noteFloat{0%,100%{transform:translateY(0) rotate(2deg)}50%{transform:translateY(-18px) rotate(-2deg)}}
+.note-paper{background:linear-gradient(135deg,#fffde7,#fff9c4);border-radius:4px 16px 16px 4px;padding:1.6rem 1.4rem 1.4rem 1.8rem;box-shadow:4px 6px 20px rgba(180,120,40,.25),0 2px 8px rgba(0,0,0,.1);position:relative;width:230px;border:1.5px solid rgba(255,180,50,.3);}
+.note-paper::before{content:'';position:absolute;top:0;left:0;width:8px;height:100%;background:linear-gradient(to right,#ffcc02,#ffd54f);border-radius:4px 0 0 4px;opacity:.7;}
+.note-lines{display:flex;flex-direction:column;gap:.5rem;margin-bottom:.8rem;}
+.note-line{height:1px;background:rgba(180,140,60,.2);border-radius:1px;}
+.note-text{font-family:'Playfair Display',serif;font-style:italic;font-size:.82rem;color:#7d5a1e;line-height:1.7;text-align:center;position:relative;display:block;width:100%;}
+.note-emoji{display:block;text-align:center;font-size:1.1rem;margin-top:.3rem;}
+/* Pin on note */
+.note-pin{position:absolute;top:-12px;left:50%;transform:translateX(-50%);font-size:1.2rem;}
+
+/* Butterflies storybook */
+.marg-butterfly{position:absolute;font-size:1.4rem;animation:mbFloat ease-in-out infinite;}
+@keyframes mbFloat{0%,100%{transform:translate(0,0) rotate(-5deg)}25%{transform:translate(20px,-25px) rotate(5deg)}75%{transform:translate(-15px,-15px) rotate(-8deg)}}
+
+/* Floating petals */
+.marg-petal-fall{position:absolute;top:-20px;border-radius:50%;opacity:0;animation:margPetalFall linear infinite;}
+@keyframes margPetalFall{0%{transform:translateY(0) rotate(0deg) translateX(0);opacity:0;}10%{opacity:.9;}90%{opacity:.3;}100%{transform:translateY(110vh) rotate(540deg) translateX(60px);opacity:0;}}
+
+/* Scene label */
+.marg-label{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);background:rgba(255,253,235,.88);backdrop-filter:blur(6px);border-radius:50px;padding:.5rem 1.5rem;font-family:'Playfair Display',serif;font-size:.88rem;color:#7d5a1e;font-style:italic;white-space:nowrap;box-shadow:0 4px 16px rgba(180,120,40,.18);border:1px solid rgba(255,200,80,.35);}
+
+/* Note cycle btn */
+.marg-note-btn{position:absolute;top:12px;right:12px;z-index:20;background:rgba(255,253,235,.85);border:1.5px solid rgba(255,180,50,.4);border-radius:50px;padding:.35rem .9rem;font-family:'Quicksand',sans-serif;font-size:.75rem;font-weight:700;color:#7d5a1e;cursor:pointer;backdrop-filter:blur(4px);transition:all .25s;}
+.marg-note-btn:hover{background:#ffcc02;color:#3a2a00;}
+</style>
+
+<div id="page-margaritas" class="page">
+  <div id="marg-scene">
+    <!-- Sky -->
+    <div class="marg-sky"></div>
+
+    <!-- Sun -->
+    <div class="marg-sun-rays" id="marg-rays"></div>
+    <div class="marg-sun"></div>
+
+    <!-- Clouds -->
+    <div class="marg-cloud" style="top:14%;animation-duration:30s;animation-delay:-5s;">
+      <div class="marg-cloud-body" style="width:130px;height:40px;position:relative;">
+        <div style="position:absolute;width:65px;height:60px;background:white;border-radius:50%;top:-30px;left:20px;"></div>
+        <div style="position:absolute;width:50px;height:45px;background:white;border-radius:50%;top:-22px;left:55px;"></div>
+      </div>
+    </div>
+    <div class="marg-cloud" style="top:22%;animation-duration:22s;animation-delay:-14s;">
+      <div class="marg-cloud-body" style="width:100px;height:32px;position:relative;">
+        <div style="position:absolute;width:50px;height:48px;background:white;border-radius:50%;top:-26px;left:15px;"></div>
+        <div style="position:absolute;width:38px;height:36px;background:white;border-radius:50%;top:-18px;left:48px;"></div>
+      </div>
+    </div>
+    <div class="marg-cloud" style="top:10%;animation-duration:38s;animation-delay:-22s;">
+      <div class="marg-cloud-body" style="width:160px;height:46px;position:relative;">
+        <div style="position:absolute;width:75px;height:68px;background:white;border-radius:50%;top:-36px;left:25px;"></div>
+        <div style="position:absolute;width:58px;height:52px;background:white;border-radius:50%;top:-26px;left:72px;"></div>
+      </div>
+    </div>
+
+    <!-- Hills -->
+    <div class="marg-hills">
+      <div class="marg-hill" style="width:130%;height:75%;left:-15%;background:linear-gradient(180deg,#c8e89a,#9ecf58);"></div>
+      <div class="marg-hill" style="width:110%;height:60%;left:-5%;background:linear-gradient(180deg,#d8f0a0,#b0e060);"></div>
+      <div class="marg-hill" style="width:120%;height:46%;left:-10%;background:linear-gradient(180deg,#e8f8b0,#c8e870);"></div>
+    </div>
+
+    <!-- Margarita field -->
+    <div class="marg-row" id="marg-row"></div>
+
+    <!-- Floating petals -->
+    <div id="marg-petals"></div>
+
+    <!-- Butterflies -->
+    <div class="marg-butterfly" style="left:15%;top:45%;animation-duration:5s;animation-delay:0s;">🦋</div>
+    <div class="marg-butterfly" style="left:70%;top:38%;animation-duration:6.5s;animation-delay:-2s;">🦋</div>
+    <div class="marg-butterfly" style="left:42%;top:50%;animation-duration:4.5s;animation-delay:-1s;">🌼</div>
+
+    <!-- Love note -->
+    <div id="marg-note">
+      <div class="note-paper">
+        <div class="note-pin">📌</div>
+        <div class="note-lines">
+          <div class="note-line"></div>
+          <div class="note-line"></div>
+          <div class="note-line"></div>
+          <div class="note-line"></div>
+          <div class="note-line"></div>
+        </div>
+        <div class="note-text" id="note-text"></div>
+      </div>
+    </div>
+
+    <!-- Cycle note btn -->
+    <button class="marg-note-btn" onclick="cycleNote()">💌 siguiente nota</button>
+
+    <!-- Label -->
+    <div class="marg-label">Para Priscila, con todo mi amor 💙🌼</div>
+  </div>
+</div>
+
+<script>
+/* ══ MARGARITAS ══ */
+const loveNotes=[
+  {text:'Ojalá todas las flores del mundo supieran lo hermosa que eres, Priscila.', emoji:'🌼'},
+  {text:'Si pudiera regalarte un campo de margaritas azules cada mañana, lo haría sin dudarlo.', emoji:'💙'},
+  {text:'Eres la flor más bonita de cualquier campo, y también de mi vida.', emoji:'🌸'},
+  {text:'Donde tú caminas, todo florece. No es magia — eres tú.', emoji:'✨'},
+  {text:'Las margaritas azules son raras y especiales. Igual que tú, Priscila.', emoji:'💐'},
+  {text:'Quiero traerte flores todos los días, pero sobre todo quiero traerte sonrisas.', emoji:'🌷'},
+  {text:'Cada pétalo de este campo dice lo mismo: te amo, te amo, te amo.', emoji:'💕'},
+];
+let noteIdx=0;
+let margStarted=false;
+
+function initMargaritas(){
+  if(!margStarted){
+    buildMargFlowers();
+    buildMargPetals();
+    buildSunRays();
+    margStarted=true;
+  }
+  showNote(0);
+}
+
+function showNote(idx){
+  noteIdx=idx;
+  const n=loveNotes[idx];
+  const el=document.getElementById('note-text');
+  el.style.opacity='0';
+  el.style.transition='opacity .4s';
+  setTimeout(()=>{
+    el.innerHTML=`${n.text}<span class="note-emoji">${n.emoji}</span>`;
+    el.style.opacity='1';
+  },300);
+}
+function cycleNote(){
+  showNote((noteIdx+1)%loveNotes.length);
+}
+
+function buildSunRays(){
+  const rays=document.getElementById('marg-rays');
+  rays.innerHTML='';
+  for(let i=0;i<12;i++){
+    const r=document.createElement('div');
+    r.className='marg-ray';
+    const len=50+Math.random()*30;
+    r.style.cssText=`width:3px;height:${len}px;top:50%;left:50%;margin-left:-1.5px;margin-top:0;transform:rotate(${i*30}deg) translateY(-${len/2+45}px);opacity:${.3+Math.random()*.3};`;
+    rays.appendChild(r);
+  }
+}
+
+function buildMargFlowers(){
+  const row=document.getElementById('marg-row');
+  row.innerHTML='';
+  const W=window.innerWidth;
+  const count=Math.floor(W/28)+6;
+
+  for(let i=0;i<count;i++){
+    const left=(i/(count-1))*100;
+    const stemH=35+Math.random()*55;
+    const scale=0.7+Math.random()*0.6;
+    const delay=Math.random()*4;
+    const speed=2.5+Math.random()*2;
+    const petalCount=12;
+    const petalSize=Math.round(8*scale);
+    const centerSize=Math.round(18*scale);
+    const centerColor=Math.random()>.4?'#ffcc02':'#ff9800';
+
+    // Build petals SVG-style with divs — all blue shades
+    const blues=['#64b5f6','#42a5f5','#90caf9','#1e88e5','#bbdefb','#5c9fd4','#7ec8e3','#a8d8ea'];
+    const petalColor=blues[Math.floor(Math.random()*blues.length)];
+
+    let petalsHtml='';
+    for(let p=0;p<petalCount;p++){
+      const angle=(360/petalCount)*p;
+      const dist=Math.round(centerSize*.55);
+      petalsHtml+=`<div class="marg-petal" style="
+        width:${petalSize}px;height:${Math.round(petalSize*1.8)}px;
+        background:${petalColor};
+        opacity:.92;
+        top:50%;left:50%;
+        margin-top:-${Math.round(petalSize*.9)}px;
+        margin-left:-${Math.round(petalSize/2)}px;
+        transform:rotate(${angle}deg) translateY(-${dist}px);
+        box-shadow:0 1px 4px rgba(0,0,0,.1);
+      "></div>`;
+    }
+
+    const f=document.createElement('div');
+    f.className='marg-flower';
+    f.style.cssText=`left:${left}%;animation:sway ${speed}s ease-in-out ${delay}s infinite;`;
+    f.innerHTML=`
+      <div style="position:relative;width:${Math.round(centerSize*3)}px;height:${Math.round(centerSize*3)}px;display:flex;align-items:center;justify-content:center;">
+        ${petalsHtml}
+        <div class="marg-center" style="
+          width:${centerSize}px;height:${centerSize}px;
+          background:radial-gradient(circle,#fff9c4,${centerColor});
+          position:relative;z-index:2;margin-top:${Math.round(centerSize*.25)}px;
+          border:1.5px solid rgba(180,120,0,.2);
+        "></div>
+      </div>
+      <div class="marg-stem" style="width:${Math.round(3*scale)}px;height:${stemH}px;position:relative;">
+        <div class="marg-leaf" style="
+          width:${Math.round(14*scale)}px;height:${Math.round(7*scale)}px;
+          position:absolute;top:${Math.round(stemH*.3)}px;left:${Math.round(2*scale)}px;
+          transform:rotate(-35deg);
+        "></div>
+        <div class="marg-leaf" style="
+          width:${Math.round(12*scale)}px;height:${Math.round(6*scale)}px;
+          position:absolute;top:${Math.round(stemH*.55)}px;right:${Math.round(2*scale)}px;
+          transform:rotate(35deg) scaleX(-1);
+        "></div>
+      </div>`;
+    row.appendChild(f);
+  }
+}
+
+function buildMargPetals(){
+  const container=document.getElementById('marg-petals');
+  container.innerHTML='';
+  const blues=['#90caf9','#64b5f6','#bbdefb','#fff9c4','#ffffff','#42a5f5'];
+  for(let i=0;i<22;i++){
+    const p=document.createElement('div');
+    p.className='marg-petal-fall';
+    const s=4+Math.random()*9;
+    const c=blues[Math.floor(Math.random()*blues.length)];
+    const dur=5+Math.random()*9;
+    const delay=Math.random()*12;
+    p.style.cssText=`left:${Math.random()*100}%;width:${s}px;height:${s}px;background:${c};animation-duration:${dur}s;animation-delay:-${delay}s;border-radius:50%;`;
+    container.appendChild(p);
+  }
+}
+</script>
+
+</body>
+</html>
