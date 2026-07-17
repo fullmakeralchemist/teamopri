@@ -15,7 +15,8 @@ body{background:var(--cream);font-family:'Quicksand',sans-serif;color:var(--text
 #page-tabs{position:fixed;top:0;left:0;right:0;z-index:300;display:flex;justify-content:center;gap:.5rem;padding:.7rem 1rem;background:rgba(255,248,244,.95);backdrop-filter:blur(16px);border-bottom:1.5px solid var(--blush);}
 .page-tab{background:none;border:2px solid var(--blush);border-radius:50px;padding:.45rem 1.4rem;font-family:'Quicksand',sans-serif;font-size:.85rem;font-weight:700;color:#a05068;cursor:pointer;transition:all .25s;letter-spacing:.03em;}
 .page-tab:hover{background:var(--petal);border-color:var(--rose);}
-.page-tab.active{background:var(--rose);color:white;border-color:var(--rose);box-shadow:0 4px 16px rgba(232,100,122,.35);}
+.page-tab.active{background:var(--rose);color:white;border-color:var(--rose);animation:tabGlow 2.2s ease-in-out infinite;}
+@keyframes tabGlow{0%,100%{box-shadow:0 4px 16px rgba(232,100,122,.35);}50%{box-shadow:0 4px 26px rgba(232,100,122,.65),0 0 18px rgba(255,210,120,.4);}}
 
 /* ── PAGES ── */
 .page{display:none;padding-top:62px;}
@@ -25,6 +26,11 @@ body{background:var(--cream);font-family:'Quicksand',sans-serif;color:var(--text
 #hearts-bg{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden;}
 .hrt{position:absolute;bottom:-60px;animation:floatUp linear infinite;opacity:0;}
 @keyframes floatUp{0%{transform:translateY(0) rotate(0deg);opacity:0;}10%{opacity:.55;}90%{opacity:.25;}100%{transform:translateY(-110vh) rotate(30deg);opacity:0;}}
+
+/* ── SPARKLES ── */
+#sparkle-bg{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden;}
+.spark{position:absolute;border-radius:50%;animation:twinkle ease-in-out infinite;}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.3);}50%{opacity:1;transform:scale(1);}}
 
 /* ── HERO ── */
 #hero{position:relative;min-height:calc(100vh - 62px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem;background:radial-gradient(ellipse at 60% 40%,#fde8ec 0%,#fff8f4 70%);z-index:1;}
@@ -281,6 +287,8 @@ h2{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3rem);color:var
 
 <!-- FLOATING HEARTS -->
 <div id="hearts-bg"></div>
+<!-- SPARKLES -->
+<div id="sparkle-bg"></div>
 
 <!-- YES SCREEN -->
 <div id="yes-screen">
@@ -312,6 +320,8 @@ h2{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3rem);color:var
   <button class="page-tab" onclick="showPage('yugioh')">🃏 Fusión</button>
   <button class="page-tab" onclick="showPage('stars')">🌌 Estrellas</button>
   <button class="page-tab" onclick="showPage('margaritas')">🌼 Margaritas</button>
+  <button class="page-tab" onclick="showPage('japan')">🎌 Te Amo</button>
+  <button class="page-tab" onclick="showPage('exam')">📚 Ánimo</button>
 </div>
 
 <!-- ══════════════════════════════════════
@@ -452,6 +462,17 @@ for(let i=0;i<28;i++){
   h.style.left=Math.random()*100+'%';h.style.fontSize=(0.8+Math.random()*1.6)+'rem';
   const dur=8+Math.random()*14;h.style.animationDuration=dur+'s';h.style.animationDelay=(Math.random()*dur)+'s';
   bg.appendChild(h);
+}
+
+/* ── SPARKLES ── */
+const sparkleColors=['#ffffff','#ffd54f','#ff9ec4','#c8a0ff','#80e0ff'];
+const sparkleBg=document.getElementById('sparkle-bg');
+for(let i=0;i<45;i++){
+  const s=document.createElement('div');s.className='spark';
+  const size=1+Math.random()*2.5;
+  const color=sparkleColors[Math.floor(Math.random()*sparkleColors.length)];
+  s.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;width:${size}px;height:${size}px;background:${color};box-shadow:0 0 ${size*3}px ${size}px ${color}aa;animation-duration:${1.5+Math.random()*3}s;animation-delay:${Math.random()*4}s;`;
+  sparkleBg.appendChild(s);
 }
 
 /* ── COUNTERS ── */
@@ -787,7 +808,7 @@ function showPage(name){
   document.querySelectorAll('.page-tab').forEach(t=>t.classList.remove('active'));
   document.getElementById('page-'+name).classList.add('active');
   const tabs=document.querySelectorAll('.page-tab');
-  const idx={main:0,poem:1,game:2,flowers:3,yugioh:4,stars:5,margaritas:6}[name];
+  const idx={main:0,poem:1,game:2,flowers:3,yugioh:4,stars:5,margaritas:6,japan:7,exam:8}[name];
   if(tabs[idx]) tabs[idx].classList.add('active');
   window.scrollTo({top:0,behavior:'smooth'});
   if(name==='game') initGame();
@@ -1867,6 +1888,8 @@ window.showPage=function(name){
   _origShowPage(name);
   if(name==='stars') initStarAtlas();
   if(name==='margaritas') initMargaritas();
+  if(name==='japan') initJapan();
+  if(name==='exam') initExam();
 };
 </script>
 
@@ -2135,6 +2158,255 @@ function buildMargPetals(){
     p.style.cssText=`left:${Math.random()*100}%;width:${s}px;height:${s}px;background:${c};animation-duration:${dur}s;animation-delay:-${delay}s;border-radius:50%;`;
     container.appendChild(p);
   }
+}
+</script>
+
+<!-- ══════════════════════════════════════
+     PAGE: TE AMO (JAPANESE STYLE)
+══════════════════════════════════════ -->
+<style>
+#page-japan{background:#2a0a1e;overflow:hidden;min-height:calc(100vh - 62px);}
+#japan-scene{position:relative;width:100%;min-height:calc(100vh - 62px);overflow:hidden;cursor:pointer;padding-bottom:3rem;}
+.jp-sky{position:absolute;inset:0;background:linear-gradient(180deg,#ff3d68 0%,#ff6f91 30%,#ff9e6d 55%,#ffd166 80%,#fff3c4 100%);}
+
+.jp-sun{position:absolute;top:10%;left:50%;transform:translateX(-50%);width:150px;height:150px;background:radial-gradient(circle,#fff3c4,#ff5a5f 60%,#e8324a);border-radius:50%;box-shadow:0 0 70px 30px rgba(255,90,95,.5);animation:jpSunPulse 4s ease-in-out infinite;z-index:0;}
+@keyframes jpSunPulse{0%,100%{transform:translateX(-50%) scale(1);}50%{transform:translateX(-50%) scale(1.06);}}
+.jp-rays{position:absolute;top:calc(10% + 75px);left:50%;width:260px;height:260px;margin-top:-130px;margin-left:-130px;z-index:0;animation:jpRaysSpin 50s linear infinite;}
+.jp-ray{position:absolute;top:50%;left:50%;background:linear-gradient(to bottom,rgba(255,255,255,.55),transparent);border-radius:2px;transform-origin:top center;}
+@keyframes jpRaysSpin{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}
+
+.jp-lantern{position:absolute;font-size:2.1rem;animation:lanternFloat ease-in-out infinite;filter:drop-shadow(0 4px 10px rgba(0,0,0,.25));}
+@keyframes lanternFloat{0%,100%{transform:translateY(0) rotate(-4deg);}50%{transform:translateY(-16px) rotate(4deg);}}
+
+.sakura-petal{position:absolute;top:-20px;border-radius:50% 0 50% 50%;opacity:0;animation:petalFall linear infinite;}
+
+.jp-title-wrap{position:relative;z-index:2;text-align:center;padding:6.5rem 1.5rem 2rem;}
+.jp-kanji{font-family:'Playfair Display',serif;font-size:clamp(1.6rem,6vw,2.8rem);color:#fff;text-shadow:0 2px 14px rgba(180,10,50,.6),0 0 26px rgba(255,255,255,.55);letter-spacing:.3em;margin-bottom:.6rem;animation:kanjiPulse 2.6s ease-in-out infinite;}
+@keyframes kanjiPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.05);}}
+.jp-main-title{font-family:'Playfair Display',serif;font-weight:700;font-size:clamp(3rem,15vw,7rem);line-height:1.05;margin:.3rem 0;background:linear-gradient(90deg,#ff4d6d,#ffd60a,#06d6a0,#4cc9f0,#c77dff,#ff4d6d);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rainbowShift 6s linear infinite;filter:drop-shadow(0 6px 18px rgba(0,0,0,.25));}
+@keyframes rainbowShift{0%{background-position:0% 50%;}100%{background-position:300% 50%;}}
+.jp-sub{font-family:'Quicksand',sans-serif;color:#fff;font-size:1rem;letter-spacing:.08em;text-shadow:0 2px 10px rgba(0,0,0,.25);margin-top:.6rem;}
+.jp-sub small{display:block;margin-top:.4rem;font-size:.75rem;opacity:.85;letter-spacing:.03em;}
+.jp-hint{margin-top:2rem;font-size:.8rem;color:#fff;opacity:.85;letter-spacing:.1em;text-transform:uppercase;animation:bounce 2s ease infinite;}
+
+.firework-particle{position:absolute;width:7px;height:7px;border-radius:50%;pointer-events:none;animation:hanabiPop .9s ease-out forwards;}
+@keyframes hanabiPop{0%{transform:translate(0,0) scale(1);opacity:1;}100%{transform:translate(var(--dx),var(--dy)) scale(.2);opacity:0;}}
+
+.jp-frame-corner{position:absolute;font-size:2.4rem;opacity:.85;z-index:1;}
+</style>
+
+<div id="page-japan" class="page">
+  <div id="japan-scene" onclick="launchHanabi(event)">
+    <div class="jp-sky"></div>
+    <div class="jp-rays" id="jp-rays"></div>
+    <div class="jp-sun"></div>
+    <div id="jp-lanterns"></div>
+    <div id="jp-petals"></div>
+    <div class="jp-frame-corner" style="top:14%;left:5%;">🌸</div>
+    <div class="jp-frame-corner" style="top:14%;right:5%;">🌸</div>
+    <div class="jp-title-wrap">
+      <div class="jp-kanji">愛してる</div>
+      <h1 class="jp-main-title">TE AMO<br>PRI</h1>
+      <div class="jp-sub">プリシラ、永遠に私の恋
+        <small>(Purishira, eien ni watashi no koi — Priscila, para siempre mi amor)</small>
+      </div>
+      <p class="jp-hint">✨ toca la pantalla para fuegos artificiales ✨</p>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ══ TE AMO (JAPAN) ══ */
+let japanStarted=false;
+function initJapan(){
+  if(japanStarted) return;
+  japanStarted=true;
+  buildJpRays();
+  buildJpLanterns();
+  buildJpPetals();
+}
+function buildJpRays(){
+  const rays=document.getElementById('jp-rays');
+  rays.innerHTML='';
+  for(let i=0;i<16;i++){
+    const r=document.createElement('div');r.className='jp-ray';
+    const len=70+Math.random()*40;
+    r.style.cssText=`width:3px;height:${len}px;margin-left:-1.5px;transform:rotate(${i*22.5}deg) translateY(-${len/2+60}px);opacity:${.25+Math.random()*.35};`;
+    rays.appendChild(r);
+  }
+}
+function buildJpLanterns(){
+  const wrap=document.getElementById('jp-lanterns');
+  wrap.innerHTML='';
+  const lefts=[6,18,32,68,82,93];
+  lefts.forEach((left,i)=>{
+    const l=document.createElement('div');l.className='jp-lantern';l.textContent='🏮';
+    l.style.cssText=`left:${left}%;top:${8+Math.random()*10}%;animation-duration:${3+Math.random()*2}s;animation-delay:${i*.4}s;`;
+    wrap.appendChild(l);
+  });
+}
+function buildJpPetals(){
+  const container=document.getElementById('jp-petals');
+  container.innerHTML='';
+  const colors=['#ffb3c6','#ffd6e0','#ffffff','#fff0f3','#ff8fab'];
+  for(let i=0;i<24;i++){
+    const p=document.createElement('div');p.className='sakura-petal';
+    const s=6+Math.random()*10;
+    const c=colors[Math.floor(Math.random()*colors.length)];
+    const dur=6+Math.random()*8;
+    const delay=Math.random()*10;
+    p.style.cssText=`left:${Math.random()*100}%;width:${s}px;height:${s}px;background:${c};animation-duration:${dur}s;animation-delay:-${delay}s;`;
+    container.appendChild(p);
+  }
+}
+function launchHanabi(e){
+  const scene=document.getElementById('japan-scene');
+  const rect=scene.getBoundingClientRect();
+  const x=e.clientX-rect.left,y=e.clientY-rect.top;
+  const colors=['#ff4d6d','#ffd60a','#06d6a0','#4cc9f0','#c77dff','#ff9e00','#ffffff'];
+  const burstColor=colors[Math.floor(Math.random()*colors.length)];
+  for(let i=0;i<28;i++){
+    const p=document.createElement('div');p.className='firework-particle';
+    const angle=(Math.PI*2/28)*i+Math.random()*.3;
+    const dist=50+Math.random()*90;
+    const dx=Math.cos(angle)*dist,dy=Math.sin(angle)*dist;
+    p.style.setProperty('--dx',dx+'px');
+    p.style.setProperty('--dy',dy+'px');
+    p.style.left=x+'px';p.style.top=y+'px';
+    p.style.background=Math.random()>.5?burstColor:colors[Math.floor(Math.random()*colors.length)];
+    scene.appendChild(p);
+    setTimeout(()=>p.remove(),900);
+  }
+}
+</script>
+
+<!-- ══════════════════════════════════════
+     PAGE: ÁNIMO PARA TU EXAMEN
+══════════════════════════════════════ -->
+<style>
+#page-exam{background:var(--cream);min-height:calc(100vh - 62px);overflow:hidden;}
+.exam-hero{text-align:center;padding:4rem 1.5rem 1.5rem;background:linear-gradient(135deg,#ff9a9e 0%,#fecfef 30%,#fecfef 50%,#a1c4fd 75%,#c2e9fb 100%);background-size:300% 300%;animation:examBgShift 10s ease infinite;}
+@keyframes examBgShift{0%{background-position:0% 50%;}50%{background-position:100% 50%;}100%{background-position:0% 50%;}}
+.exam-pompoms{font-size:2.6rem;animation:pomShake 1.4s ease-in-out infinite;margin-bottom:.6rem;}
+@keyframes pomShake{0%,100%{transform:rotate(-8deg);}50%{transform:rotate(8deg);}}
+.exam-hero h1{font-family:'Playfair Display',serif;font-size:clamp(1.9rem,5.5vw,3rem);color:var(--deep);text-shadow:0 2px 10px rgba(255,255,255,.5);}
+.exam-hero p{margin-top:.6rem;font-size:1rem;color:#7d2035;font-weight:600;}
+
+.exam-wrap{max-width:640px;margin:0 auto;padding:2.5rem 1.5rem 6rem;text-align:center;}
+
+.exam-quote-card{background:white;border-radius:1.8rem;padding:2rem 1.6rem;box-shadow:0 10px 36px rgba(232,100,122,.18);border:1.5px solid #fcdde5;transition:opacity .3s;}
+.exam-quote-emoji{font-size:2.6rem;margin-bottom:.6rem;}
+.exam-quote-text{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(1rem,2.3vw,1.2rem);color:#6b2d42;line-height:1.7;}
+.exam-next-btn{margin-top:1.2rem;background:white;color:var(--rose);border:2px dashed var(--blush);border-radius:50px;padding:.6rem 1.6rem;font-family:'Quicksand',sans-serif;font-size:.88rem;font-weight:700;cursor:pointer;transition:all .3s;}
+.exam-next-btn:hover{background:var(--petal);border-color:var(--rose);transform:scale(1.03);}
+
+.exam-meter-card{margin-top:2.2rem;background:white;border-radius:1.6rem;padding:1.5rem 1.6rem;box-shadow:0 6px 26px rgba(232,100,122,.13);border:1.5px solid #fcdde5;}
+.exam-meter-label{font-size:.85rem;color:#a05068;font-weight:700;margin-bottom:.7rem;}
+.exam-meter-track{width:100%;height:16px;background:var(--petal);border-radius:20px;overflow:hidden;box-shadow:inset 0 2px 6px rgba(232,100,122,.15);}
+.exam-meter-fill{height:100%;width:0%;border-radius:20px;background:linear-gradient(90deg,#ff9a9e,#fecfef,#a1c4fd,#84fab0);background-size:300% 100%;animation:examBgShift 4s ease infinite;transition:width .6s cubic-bezier(.34,1.56,.64,1);}
+.exam-meter-value{margin-top:.5rem;font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--rose);font-weight:700;}
+
+.exam-checklist{margin-top:2.2rem;text-align:left;background:white;border-radius:1.6rem;padding:1.6rem 1.8rem;box-shadow:0 6px 26px rgba(232,100,122,.13);border:1.5px solid #fcdde5;}
+.exam-check-item{display:flex;align-items:center;gap:.7rem;padding:.55rem 0;font-size:.92rem;color:#6b2d42;cursor:pointer;transition:all .25s;border-radius:.8rem;}
+.exam-check-item input{width:18px;height:18px;accent-color:var(--rose);cursor:pointer;flex-shrink:0;}
+.exam-check-item.checked{color:#3a9a5c;text-decoration:line-through;opacity:.75;}
+.exam-check-item.checked span::after{content:' ✅';text-decoration:none;}
+
+.exam-cheer-btn{margin-top:2.4rem;background:linear-gradient(135deg,#ff9a9e,#c77dff,#4cc9f0);background-size:250% 100%;animation:examBgShift 5s ease infinite;color:white;border:none;border-radius:50px;padding:1.1rem 2.4rem;font-family:'Quicksand',sans-serif;font-size:1.05rem;font-weight:700;cursor:pointer;box-shadow:0 10px 28px rgba(200,120,255,.35);transition:transform .3s;letter-spacing:.03em;}
+.exam-cheer-btn:hover{transform:scale(1.06) translateY(-3px);}
+
+#exam-final-msg{margin-top:2rem;background:linear-gradient(135deg,#fce4ec,#fff8f4);border-radius:1.6rem;padding:1.8rem;border:2px solid var(--blush);}
+#exam-final-msg p{font-family:'Playfair Display',serif;font-size:1.15rem;color:var(--deep);font-style:italic;line-height:1.6;}
+</style>
+
+<div id="page-exam" class="page">
+  <div class="exam-hero">
+    <div class="exam-pompoms">🎉🎊📣</div>
+    <h1>¡Tú puedes con todo, Priscila!</h1>
+    <p>Un pequeño rincón de ánimo antes de tu examen 💪📚</p>
+  </div>
+  <div class="exam-wrap">
+    <div class="exam-quote-card" id="exam-quote-card">
+      <div class="exam-quote-emoji" id="exam-quote-emoji">🌟</div>
+      <div class="exam-quote-text" id="exam-quote-text"></div>
+    </div>
+    <button class="exam-next-btn" onclick="nextExamQuote()">💌 Otro mensaje de ánimo</button>
+
+    <div class="exam-meter-card">
+      <div class="exam-meter-label">Nivel de confianza en ti, Priscila 💯</div>
+      <div class="exam-meter-track"><div class="exam-meter-fill" id="exam-meter-fill"></div></div>
+      <div class="exam-meter-value" id="exam-meter-value">0%</div>
+    </div>
+
+    <div class="exam-checklist">
+      <div class="section-label" style="margin:0 auto 1rem;display:table;">✅ Antes de entrar</div>
+      <label class="exam-check-item"><input type="checkbox" onchange="checkExamItem(this)"/><span>Dormiste y descansaste bien 😴</span></label>
+      <label class="exam-check-item"><input type="checkbox" onchange="checkExamItem(this)"/><span>Desayunaste algo rico 🍳</span></label>
+      <label class="exam-check-item"><input type="checkbox" onchange="checkExamItem(this)"/><span>Respiraste hondo tres veces 🌬️</span></label>
+      <label class="exam-check-item"><input type="checkbox" onchange="checkExamItem(this)"/><span>Recordaste que ya te preparaste para esto 📖</span></label>
+      <label class="exam-check-item"><input type="checkbox" onchange="checkExamItem(this)"/><span>Sabes que confío en ti al 100% 💗</span></label>
+    </div>
+
+    <button class="exam-cheer-btn" onclick="cheerBurst()">🎓 ¡Mándame tu buena vibra! 🎓</button>
+    <div id="exam-final-msg" style="display:none;">
+      <p>Pase lo que pase, Priscila... ya eres un éxito para mí. Ve y demuéstrale a ese examen de lo que estás hecha. ¡Te amo, tú puedes! 💖📚</p>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ══ ÁNIMO EXAMEN ══ */
+const examQuotes=[
+  {emoji:'🌟',text:'Priscila, ya llevas toda la preparación dentro de ti. Solo confía y déjala salir.'},
+  {emoji:'💪',text:'No estás improvisando, has estudiado. Tu examen no sabe con quién se está metiendo.'},
+  {emoji:'📚',text:'Cada hora que le dedicaste a estudiar hoy se convierte en seguridad en ese examen.'},
+  {emoji:'🧠',text:'Tu mente es brillante, capaz e imparable. Yo lo veo todos los días contigo.'},
+  {emoji:'💗',text:'Pase lo que pase en ese examen, para mí ya eres un éxito total, mi amor.'},
+  {emoji:'🌈',text:'Respira. Relaja los hombros. Ya ganaste solo por presentarte con esa valentía.'},
+  {emoji:'🏆',text:'Estoy increíblemente orgulloso de ti, Priscila. Vas a hacerlo increíble.'},
+];
+let examQuoteIdx=0;
+let examStarted=false;
+function initExam(){
+  if(examStarted) return;
+  examStarted=true;
+  showExamQuote(0);
+}
+function showExamQuote(i){
+  examQuoteIdx=i;
+  const q=examQuotes[i];
+  const card=document.getElementById('exam-quote-card');
+  card.style.opacity='0';
+  setTimeout(()=>{
+    document.getElementById('exam-quote-emoji').textContent=q.emoji;
+    document.getElementById('exam-quote-text').textContent=q.text;
+    card.style.opacity='1';
+  },250);
+}
+function nextExamQuote(){showExamQuote((examQuoteIdx+1)%examQuotes.length);}
+
+let examChecked=0;
+function checkExamItem(cb){
+  const item=cb.closest('.exam-check-item');
+  item.classList.toggle('checked',cb.checked);
+  examChecked+=cb.checked?1:-1;
+  const total=document.querySelectorAll('.exam-check-item input').length;
+  const pct=Math.round((examChecked/total)*100);
+  document.getElementById('exam-meter-fill').style.width=pct+'%';
+  document.getElementById('exam-meter-value').textContent=pct+'%';
+}
+
+function cheerBurst(){
+  const cel=['📚','✏️','🎓','⭐','🌟','💪','🏆','✨','💗'];
+  for(let i=0;i<50;i++){
+    setTimeout(()=>{
+      const h=document.createElement('div');
+      h.style.cssText=`position:fixed;left:${Math.random()*100}vw;top:-40px;font-size:${1.4+Math.random()*2}rem;z-index:1000;animation:floatUp ${3+Math.random()*3}s linear forwards;pointer-events:none;`;
+      h.textContent=cel[Math.floor(Math.random()*cel.length)];
+      document.body.appendChild(h);setTimeout(()=>h.remove(),6000);
+    },i*60);
+  }
+  document.getElementById('exam-final-msg').style.display='block';
 }
 </script>
 
